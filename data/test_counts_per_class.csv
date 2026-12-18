@@ -1,0 +1,17 @@
+label,split_lodo_plantdoc,split_lodo_plantcity,split_lodo_plantvillage,split_xfer_plantvillage_to_plantcity,split_xfer_plantvillage_to_plantdoc,split_xfer_plantcity_to_plantvillage,split_xfer_plantcity_to_plantdoc,split_xfer_plantdoc_to_plantvillage,split_xfer_plantdoc_to_plantcity
+Corn__northern_leaf_blight,188,0,970,0,188,0,0,970,0
+Tomato__septoria_leaf_spot,142,334,1745,334,142,1745,142,1745,334
+Corn__common_rust,111,0,985,0,111,0,0,985,0
+Tomato__late_blight,110,277,1861,277,110,1861,110,1861,277
+Tomato__bacterial_spot,104,399,1976,399,104,1976,104,1977,400
+Tomato__leaf_mold,90,394,927,394,90,927,90,927,394
+Apple__cedar_apple_rust,89,0,270,0,89,0,0,270,0
+Apple__healthy,88,155,1571,157,89,1575,90,1585,170
+Apple__scab,87,0,623,0,87,0,0,623,0
+Tomato__early_blight,80,400,973,400,80,973,80,973,400
+Tomato__yellow_leaf_curl_virus,71,406,5139,406,71,5140,72,5139,406
+Corn__gray_leaf_spot,64,115,508,115,64,508,64,508,115
+Tomato__healthy,62,384,1578,384,62,1578,62,1578,384
+Tomato__mosaic_virus,53,0,362,0,53,0,0,362,0
+Corn__healthy,0,127,1147,127,0,1147,0,0,0
+Tomato__spider_mites,0,126,1629,126,0,1629,0,0,0

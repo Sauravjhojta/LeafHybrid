@@ -1,0 +1,14 @@
+Logit distillation from DINOv2-B & -- & 9 & $-0.63$ & [$-1.6$, $+0.4$] & 0.183 \\
+Dataset-balanced sampling & -- & 3 & $-1.81$ & [$-4.5$, $+0.9$] & 0.104 \\
+SDPM losses (prototype + relation) & \cite{zhan2025sdpm} & 9 & $-0.90$ & [$-1.9$, $+0.1$] & 0.079 \\
+Swap of the center leaf only & \cite{terzi2026dsal} & 9 & $+0.03$ & [$-0.6$, $+0.7$] & 0.910 \\
+Zoom-out + species head & \cite{gui2021towards} & 9 & $-0.32$ & [$-1.8$, $+1.1$] & 0.619 \\
+Channel-orthogonal loss & \cite{gui2021towards} & 3 & $-0.02$ & [$-0.9$, $+0.9$] & 0.923 \\
+Same-crop lesion mixing & -- & 3 & $-2.13$ & [$-7.3$, $+3.0$] & 0.216 \\
+Adversarial dataset alignment & \cite{ganin2016dann} & 3 & $+1.09$ & [$-1.6$, $+3.8$] & 0.223 \\
+Leaf-guided token pruning (50\%) & \cite{liang2022evit} & 9 & $-3.82$ & [$-7.1$, $-0.5$] & 0.028 \\
+Weight averaging (EMA) & -- & 9 & $+0.84$ & [$-0.4$, $+2.1$] & 0.147 \\
+Real cross-dataset backgrounds & \cite{jeon2026bridging} & 3 & $+0.07$ & [$-0.8$, $+1.0$] & 0.786 \\
+Swap-consistency loss & -- & 9 & $-0.13$ & [$-1.9$, $+1.6$] & 0.868 \\
+Lesion transplant & -- & 9 & $-2.38$ & [$-4.0$, $-0.8$] & 0.009 \\
+Leaf-only Fourier style transfer & \cite{yang2020fda} & 3 & $-0.96$ & [$-2.9$, $+1.0$] & 0.169 \\

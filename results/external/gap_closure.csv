@@ -1,0 +1,4 @@
+target,plain,recipe,leafhybrid,trained_on_target,gap_plain,closed_recipe,closed_lh
+plantvillage,31.28,50.09,51.32,98.29,67.01,28.06,29.9
+plantcity,38.18,39.78,39.58,95.17,56.99,2.8,2.45
+plantdoc,43.04,44.89,44.59,63.02,19.97,9.25,7.76

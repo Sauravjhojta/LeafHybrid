@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the datasets you use."
+title: "LeafHybrid: code, splits, annotations and results for laboratory-to-field leaf disease recognition"
+type: software
+authors:
+  - given-names: Saurav
+    affiliation: "Jaypee University of Information Technology"
+  - given-names: Ravi
+    family-names: Sharma
+    affiliation: "Jaypee University of Information Technology"
+  - given-names: Faisal
+    family-names: Firdous
+    affiliation: "Jaypee University of Information Technology"
+  - given-names: Pankaj
+    family-names: Dhiman
+    affiliation: "Jaypee University of Information Technology"
+  - given-names: Arvind
+    family-names: Kumar
+    affiliation: "Jaypee University of Information Technology"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+preferred-citation:
+  type: article
+  title: "Class-Equalized Background Swap and Crop-Aware Classification for Laboratory-to-Field Leaf Disease Recognition"
+  authors:
+    - given-names: Saurav
+    - given-names: Ravi
+      family-names: Sharma
+    - given-names: Faisal
+      family-names: Firdous
+    - given-names: Pankaj
+      family-names: Dhiman
+    - given-names: Arvind
+      family-names: Kumar
+  journal: "Computers and Electronics in Agriculture"
+  status: submitted
+  year: 2026

@@ -1,0 +1,17 @@
+Strong aug.\ + lab.\ swap & keep & $-0.12$ & $+2.20$ & $+2.35$ & keep in 2/3 \\
+Frozen BatchNorm & keep & $+4.31$ & $+6.36$ & $+7.42$ & keep \\
+No stochastic depth & keep & $+1.15$ & $+3.42$ & $+0.79$ & keep \\
+Field-photo swap & keep & $+1.50$ & $+1.88$ & $+1.17$ & keep \\
+Whole recipe (DeiT-S) & keep & $+1.81$ & $+3.93$ & $+8.14$ & keep \\
+Background swap (on fixes + aug.) & keep & $+1.46$ & $+5.04$ & $+2.27$ & keep \\
+Lesion blocks + leaf head & keep & $+3.00$ & $-2.46$ & $-1.52$ & keep in 1/3 \\
+Branch dropout & keep & $-0.83$ & $+1.28$ & $-0.53$ & keep in 1/3 \\
+MixStyle & keep & $+1.54$ & $-0.36$ & $+1.70$ & keep in 2/3 \\
+Lesion pooling & keep & $+1.13$ & $+1.58$ & $+0.99$ & keep \\
+Crop head & keep & $+1.05$ & $+2.25$ & $+2.43$ & keep \\
+Crop head on lesion pooling & keep & $+0.89$ & $+2.07$ & $+1.87$ & keep \\
+Remove leaf head (final) & pre-registered & $-0.36$ & $+0.13$ & $-0.53$ & keep in 1/3 \\
+Token pruning & reject & $-3.17$ & $-8.44$ & $-2.78$ & reject \\
+Zoom-out + species head & reject & $-0.27$ & $-1.52$ & $+1.05$ & keep in 1/3 \\
+SDPM losses & reject & $+0.35$ & $-0.62$ & $-1.44$ & keep in 1/3 \\
+Logit distillation & reject & $-1.05$ & $+0.29$ & $-1.26$ & keep in 1/3 \\

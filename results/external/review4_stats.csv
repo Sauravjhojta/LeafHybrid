@@ -1,0 +1,12 @@
+model,what,runs,splits,cross,delta,ci95,better,p,wilcoxon,d_indomain
+LeafHybrid-11M-HILEAD,"HiLeaD per-crop heads, hard routing vs our factorized head",27,9,42.84,-2.54,"[-4.02, -1.06]",1/9,0.004190740211859313,0.0078125,-0.35
+LeafHybrid-11M-B-LESION,flat head (no crop head) vs our factorized head,27,9,44.01,-1.37,"[-1.92, -0.83]",0/9,0.00040264189997575995,0.00390625,-1.52
+LeafHybrid-11M-ABMIL,attention-MIL pooling vs lesion pooling,27,9,45.86,0.48,"[-0.67, 1.63]",5/9,0.36731847290866226,0.359375,1.08
+LeafHybrid-11M-CAMPOOL,CAM-weighted pooling vs lesion pooling,27,9,44.59,-0.8,"[-1.68, 0.09]",3/9,0.07154804842975385,0.09765625,0.22
+LeafHybrid-11M-UNET,U-Net field masks vs learned-selection masks,27,9,45.05,-0.33,"[-0.58, -0.08]",2/9,0.01632361597701633,0.02734375,0.09
+TinyViT-11M-BGF-V3-RHO02,swap rate 0.2 vs 0.4,27,9,41.33,-0.54,"[-1.09, 0.02]",1/9,0.055386645973549364,0.0546875,
+TinyViT-11M-BGF-V3-RHO06,swap rate 0.6 vs 0.4,27,9,42.48,0.61,"[-0.06, 1.29]",7/9,0.06746360375751771,0.12890625,
+LeafHybrid-11M-TAU25,tau 2.5 vs 5,27,9,45.66,0.27,"[-0.19, 0.73]",5/9,0.20989287696876277,0.359375,
+LeafHybrid-11M-TAU10,tau 10 vs 5,27,9,43.94,-1.45,"[-2.76, -0.14]",1/9,0.03451496199771972,0.0078125,
+LeafHybrid-11M-LAM025,lambda 0.25 vs 0.5,27,9,45.59,0.21,"[-0.02, 0.44]",8/9,0.07026000056109284,0.07421875,
+LeafHybrid-11M-LAM1,lambda 1.0 vs 0.5,27,9,45.28,-0.11,"[-0.45, 0.24]",4/9,0.5022951124623741,0.49609375,

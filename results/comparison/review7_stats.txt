@@ -1,0 +1,45 @@
+A. Dependence of the nine cross-dataset splits (macro-F1 points)
+comparison                                   mean p(9 splits) | crossed mu    se  p(2df) |   cluster means PV/PC/PD  p(2df) | var tgt/src/res
+Background swap, isolated (TinyViT-11M)     +3.24     0.00081 |      +3.24  0.69   0.043 |        +2.75/+2.54/+4.41   0.032 | 0.00/0.36/3.26
+Whole recipe (DeiT-S)                       +5.67      0.0064 |      +5.67  2.80   0.180 |        +9.79/+2.55/+4.66   0.119 | 10.27/10.15/9.39
+Field-photo swap (DeiT-S)                   +2.52       0.014 |      +2.52  1.44   0.222 |        +4.68/+1.18/+1.71   0.147 | 1.59/3.83/2.42
+Equalized vs plain swap rate                +0.33         0.4 |      +0.33  0.37   0.465 |        +0.23/+0.52/+0.25   0.069 | 0.00/0.00/1.25
+Lesion pooling added                        +1.23      0.0013 |      +1.23  0.37   0.079 |        +1.58/+1.35/+0.75   0.038 | 0.00/0.26/0.43
+Crop head added                             +1.37      0.0004 |      +1.37  0.34   0.055 |        +1.29/+1.10/+1.73   0.018 | 0.00/0.21/0.38
+Both heads                                  +2.60       2e-05 |      +2.60  0.29   0.012 |        +2.87/+2.45/+2.48   0.003 | 0.00/0.00/0.77
+All proposed layers                         +3.52      0.0095 |      +3.52  2.21   0.252 |        +4.58/+5.22/+0.75   0.128 | 2.04/12.27/1.03
+Lesion pooling vs attention-MIL             -0.48        0.37 |      -0.48  0.88   0.641 |        -1.20/-0.83/+0.60   0.476 | 0.00/1.92/1.16
+Final vs DINOv2-B + recipe                  -0.45        0.81 |      -0.45  3.76   0.916 |        -5.33/+2.85/+1.14   0.874 | 18.60/20.20/10.53
+Final vs Swin-B + recipe                    -0.42        0.79 |      -0.42  1.67   0.826 |        -3.67/+1.89/+0.52   0.826 | 2.27/0.00/18.34
+
+B. Outer-fold (held-out dataset) score of nested selection: LODO macro-F1 on T of the candidate that is best on the
+   six transfer runs between the other two datasets
+  head candidates (all with the recipe): 11 candidates
+    held out plantvillage: nested choice LeafHybrid-11M-B-LESCROP         LODO  55.0 | reported model  55.0 | first candidate TinyViT-11M-BGF-V3  50.1
+    held out plantcity   : nested choice LeafHybrid-11M-ABMIL             LODO  44.9 | reported model  43.9 | first candidate TinyViT-11M-BGF-V3  39.8
+    held out plantdoc    : nested choice LeafHybrid-11M-ABMIL             LODO  47.5 | reported model  46.8 | first candidate TinyViT-11M-BGF-V3  44.9
+    mean LODO: nested selection 49.12 | reported model 48.57 | first candidate 44.92
+  recipe candidates (TinyViT-11M): 8 candidates
+    held out plantvillage: nested choice TinyViT-11M-BGF-V3-FLAT          LODO  49.9 | reported model  50.1 | first candidate TinyViT-11M  31.3
+    held out plantcity   : nested choice TinyViT-11M-BGF-V3               LODO  39.8 | reported model  39.8 | first candidate TinyViT-11M  38.2
+    held out plantdoc    : nested choice TinyViT-11M-BGF-V3-FLAT          LODO  45.5 | reported model  44.9 | first candidate TinyViT-11M  43.0
+    mean LODO: nested selection 45.05 | reported model 44.92 | first candidate 37.50
+  recipe candidates (DeiT-S): 5 candidates
+    held out plantvillage: nested choice DeiT-S-BGF-V3                    LODO  48.9 | reported model  48.9 | first candidate DeiT-S  37.7
+    held out plantcity   : nested choice DeiT-S-BGF-V3                    LODO  45.2 | reported model  45.2 | first candidate DeiT-S  38.3
+    held out plantdoc    : nested choice DeiT-S-BGF-V3                    LODO  39.5 | reported model  39.5 | first candidate DeiT-S  34.4
+    mean LODO: nested selection 44.53 | reported model 44.53 | first candidate 36.79
+
+C. Equivalence (TOST, alpha 0.05) of the final model with the 86M models trained with the recipe
+  vs DINOv2-B-BGF-V3  delta 1.0: TOST p 0.386
+  vs DINOv2-B-BGF-V3  delta 1.5: TOST p 0.292
+  vs DINOv2-B-BGF-V3  delta 2.0: TOST p 0.212
+  vs DINOv2-B-BGF-V3  delta 3.0: TOST p 0.101
+  vs DINOv2-B-BGF-V3  mean -0.45, 90% interval [-3.87, +2.97] -> equivalent within +-3.87 points (9 splits)
+  vs DINOv2-B-BGF-V3  held-out-dataset clusters: mean -0.45, 90% interval [-7.72, +6.83]
+  vs Swin-B-BGF-V3    delta 1.0: TOST p 0.353
+  vs Swin-B-BGF-V3    delta 1.5: TOST p 0.244
+  vs Swin-B-BGF-V3    delta 2.0: TOST p 0.160
+  vs Swin-B-BGF-V3    delta 3.0: TOST p 0.061
+  vs Swin-B-BGF-V3    mean -0.42, 90% interval [-3.19, +2.36] -> equivalent within +-3.19 points (9 splits)
+  vs Swin-B-BGF-V3    held-out-dataset clusters: mean -0.42, 90% interval [-5.30, +4.47]

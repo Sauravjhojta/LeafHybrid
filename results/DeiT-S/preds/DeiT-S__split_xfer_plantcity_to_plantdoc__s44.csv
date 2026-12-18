@@ -1,0 +1,815 @@
+img_path,source,orig_class,label,pred,confidence
+images/9089db404a4bc69f03bd695b7d78e980.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__brown_spot,0.1832146
+images/d9c2a93f60568485c989670d9bbf703b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.33661824
+images/69ae07dce6d928cbfccd6cf7298520f1.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.3422099
+images/f186cb79af2939404c4f64e948c734a9.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.7019151
+images/b1925a8a3b3fe96efa02a57b6aae0e3f.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__septoria_leaf_spot,0.86084855
+images/2ddd7bd009591273e9f3b1815812445c.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.3812731
+images/03b9bdff3190393a64e957e12a208467.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__yellow_leaf_curl_virus,0.20790824
+images/dcfc84683d59c33927129ea7cf615112.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.2891358
+images/212647f1476c618f8c40e33c14f1e5d3.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_mold,0.25073767
+images/71bb3f82647e48b5e1884e41566508e3.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.45327356
+images/b554bc4d33199c5b7b298c94ceb56834.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.38290203
+images/1ea77397432ebae186f737635442fa44.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.55052674
+images/607b5aa33f274e54f7b72ae46eba0887.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.860031
+images/723c0872b986580159443a60b9b0b828.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.37721902
+images/329f895409e64044ce54d63b17adced4.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.21580186
+images/f07ae8593f2c5ac37ee411ea7f9e33d0.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__fusarium_wilt,0.79938686
+images/6ba1300099da0822038fc2e39309e102.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.24353714
+images/c237d9cd5c66f8704b74219bcd6fcd9c.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.27288812
+images/0dde284f9c07a5e2e0237f63b522e050.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.27710077
+images/4ec55c8641ed68caed97e3bc5eb79ae3.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.33979875
+images/aff08976469bd8e9261c32593eaf294f.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.3221616
+images/571c3940e461f80bea459cc825842e46.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.18542759
+images/5069278ab109d3023ebd828ea8922570.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.5788506
+images/4334e2ff098ae05b00f0ef4475bff325.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.23495328
+images/6ce2e8a87ea97ecf40e9da20a0242b75.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.31217813
+images/c1dcd41250e9d8ec40cec6ca3605234c.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.63369215
+images/0ef151aecd46f313fc490b882dfd3a20.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__spider_mites,0.35774806
+images/295c3a4034852e685b27b6eb1257911e.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__verticillium_wilt,0.4003141
+images/2b5a31462a6d6894647ce75bf0934f53.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__yellow_leaf_curl_virus,0.14136279
+images/c3696abe681df0d51789c5f44442ace5.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.14137587
+images/43347aca4e96b62a12670cd5327f2ff4.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.8615649
+images/40d2477dd857a2effea9cb3d386964f9.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.21161513
+images/d946f18b4b98acc20594e159f18b1a07.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.25667688
+images/ef7aa4da5f78915b738b4da5d5d82397.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__verticillium_wilt,0.2423253
+images/d6e6561b78bf7cea84c977af409d96b1.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.1962803
+images/6f5ec07592f7864db2f16b3a308415b0.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.64831644
+images/d22d8f0b0ad2a4212d05b869f87c90e9.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.9565259
+images/5b4163adb2bd89b453328e8063b16f37.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Corn__healthy,0.16630489
+images/77de70e8fc49af0a19892ca9407fe094.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.48079848
+images/0c79b0563d44ad16229d8e68acd5658e.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__healthy,0.22260234
+images/148c8d901a6614814a8eb70bf915882c.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.772668
+images/ddb7c415c0a4ed658cb3a8645b8177d5.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.83746284
+images/862c3905b8f4c8e4fa69c0366c912fcd.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.3061081
+images/e97e953f4a591d3f2b2c164751c59186.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.64640915
+images/0b140ed12a3f508c1e5a5be64b9a97a5.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Corn__healthy,0.16259047
+images/a27db6dc8df5f08762c1d32c2ebafc0f.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.23749584
+images/b04b58d04bbe3d5c097962dd0b036be9.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.5893324
+images/ffc53979fe36cf2ea2a39ffdd24d8a9e.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.3976059
+images/18bc2156b3f4e0976b38426523601a69.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.2952678
+images/df48f47612d9fb63fbc48f344d04a992.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__leaf_mold,0.4451733
+images/59b2bf9f04abfa10fd38279d8e5024d2.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.306148
+images/3311a7162f523ef7dc4f5b02033d6ecf.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.8747703
+images/a62ffff9a4cb88d95eb31014bfb9d9f1.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.7444396
+images/dfc03dd488c2ca607da4ca6bd7ac2485.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.21865654
+images/cf445f58fb1e8a95b56360cf99b458f3.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.77452004
+images/03471392f4ed6981b8c1ee9635859489.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.8017063
+images/f3b92dadcc0b2272223af4dfc4496d66.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Corn__healthy,0.20809783
+images/6dd2b8d3db70760e656878097e977326.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.5640544
+images/aa81c8cfdf58110556468415ecc4f86e.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.63670963
+images/c44b095e2690b59821b3b84323d92cba.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__early_blight,0.2957314
+images/91ed7f14422ca75f12e90e6f91854a65.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.16733336
+images/fa1a22838e982e0efba0a722731c6b3b.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Corn__healthy,0.21954861
+images/6114d7f45b62074ece1bb5d77ad8b6ef.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.25222084
+images/4ecee7e4e00ea1442d6c94733a3ed06e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.80473554
+images/1396c6fb4b2b58472ad095348c7bede4.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.4542464
+images/e97d59988b2d3aa3de2afc8c0b716f9d.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.20574383
+images/328cd219347e2fef44b8e55d677ed641.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.33525562
+images/e06ec54e5983c45e532511695f00cf49.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.24226157
+images/f533ad038bc0a67681d684b367ce2fdf.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.258441
+images/42c2d51855f247153f5fa440afc149b2.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.44953036
+images/23cf8f511a15baf61f7c7f5a09532378.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.26891357
+images/44166243c237b84a5f51d7d425dada5a.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__bacterial_spot,0.21930557
+images/bedcedb8ed191a84528e1a4a67badcfc.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.28706038
+images/7099713fddb713dea084f013c271143e.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.19814155
+images/a3812c3b450d5df53d52190f2857efea.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.43678895
+images/2370d221b4e42b38e3e67d877bcde2aa.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.22144386
+images/6dafe6390ecc61ba712492265ceed870.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.45596427
+images/50097f00157991005e74b3b77910ce68.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.65348
+images/9f531b91c7d732774788ef4f1a62f177.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.35442132
+images/770f0921ff6606bd5b82c950d1874303.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.3641689
+images/0142561860d459a41de530c2f7dd19bc.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.38823068
+images/251b8847152b901a97b3aa127053f7a1.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.6153383
+images/80343057dd42c6a40a297c54e0fcc077.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.81750435
+images/8c8b681a243192d61df0f069c0076bd2.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.2233299
+images/a8fbee1ee6efda130608a9b8c6e30df8.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.1779109
+images/5b2f1abbd4b4f7d66676bea595a4063c.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.39616364
+images/1f3e9eb3db76e9d8f1edbadf3948f867.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.1808978
+images/f67029ccfa719afd700fb58572416651.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__bacterial_spot,0.20641533
+images/821f723941dd2ac6aecfb1e49b4b6891.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.81230164
+images/3b38beb09ae959e24cafc6d26300bdfa.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.3227976
+images/26680066f28674f7776850e01b87f32e.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__yellow_leaf_curl_virus,0.22643021
+images/20db7b8b3cbd31e2921a3aba71c99a42.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.27864623
+images/08ee184134eedab6ca96957a5c2549c7.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__bacterial_spot,0.23425458
+images/66ad587def62f12feddeb7cecc4abbcb.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.49629185
+images/6669978c64e2f9271537299fe4c000f0.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__septoria_leaf_spot,0.5361309
+images/263d0b30d049cd7314f9307c9bb425b8.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__black_spot,0.34200805
+images/7e84de5747b235a6f67a2a3758f9ca9f.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.27444166
+images/59c8df696985731c6a857e7065f33bcf.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.1905722
+images/7267dc21e8b9038a5464831f120bbc2e.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.32925957
+images/044baa4e16f5167d7c5d5809f58d4d50.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.39324397
+images/c34c64067043c58b66d9a8e94fce0992.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__late_blight,0.26083183
+images/03fb4836a4dd9661fe7090bb23b70905.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.20845151
+images/5254333d8f6e30a6d722c43f68032030.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.42421755
+images/9e270fecb70fc6233155dc29ff60143c.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.62205803
+images/4cb9ea3de52f165bd351844f66aa7e6f.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.3082906
+images/d45dc13a4ef19e875e35cf127a8a5fd2.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__early_blight,0.684461
+images/a51fbc618fc5fb00259f54c49e60da95.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.34000033
+images/fc3c4dcda0c4d12ed4532d8dcd68020b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__leaf_mold,0.24735689
+images/e4eea971d1f947e96cfdccce18202d40.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.555997
+images/24d03aa0db1c74f59606dd251bbad83c.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.22362694
+images/229491463314ba74fb116c5f86894f19.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__black_spot,0.26620284
+images/299f2dc66a1c186036b5052302e7edc3.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.47110924
+images/dd2a681c07dbc55ef982de1a46e2f809.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__yellow_leaf_curl_virus,0.26648563
+images/c43ee7aec83bf4b8e057029dfedfc22b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.3446051
+images/0775eee0240c07b1b5c0a1ca742f34c7.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.40264153
+images/bf6983dfe85d834722709d7cb2b05af0.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.49740374
+images/165178156f9680280225213b6d1385b7.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.6641824
+images/e5d2068677c77e199840ba98d1e5eba7.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__bacterial_spot,0.35172498
+images/9d637807a85352005cde8b03f13e4a6b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__spider_mites,0.18276918
+images/75c41304efdcefce23759d1b66d74e5c.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__healthy,0.2192871
+images/e14b1a6b2ff987575374cdf68f45e15b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.5028546
+images/730b3a62ffbe187709ff5bafad4b1045.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__early_blight,0.27385107
+images/c16369ba7dc0fa1fcc8dffb8f8194c9b.jpg,plantdoc,Tomato leaf,Tomato__healthy,Tomato__bacterial_spot,0.24846295
+images/483ac10d41cc43f0b2e7326b5f6c2c55.jpg,plantdoc,Tomato leaf,Tomato__healthy,Apple__healthy,0.27347898
+images/4babaedef1709d2ecac2a55d78a22b8b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.40308183
+images/be598f4c7d181d918f9ec673e3a9e64c.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.84846616
+images/06f25a0765a089e2cc656616e81ac482.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.2375106
+images/25d361705e1d82f2ed3561e3049128c2.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.35756654
+images/d8b86960d2820fbd2715967ed575acf0.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Corn__holcus_leaf_spot,0.139453
+images/f1ffb60268940b90b8f491319cee748b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.5073048
+images/86a9121cd2134ea75839c67737bc3902.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Apple__black_spot,0.14317799
+images/9eac06eefb2710201687e2bf6027d281.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.31641686
+images/de7eff5e1a6c2a6b4469d2314194850d.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.68315786
+images/838da30ba4f0f2f99534bccc74e9ceca.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.62220275
+images/1d0721469bf49d2ed1d7fc1e13f9377e.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.19626269
+images/83012a7e96576aac4338730beda488a8.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_miner,0.25736374
+images/441372e9942d6808a6ac1ff057941a03.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__healthy,0.21139567
+images/5933e6ad1e9750e59f5fd2ad9e65cc02.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.35107398
+images/eb6d705522aaf9f6ae21ff97df7ee8c8.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.374771
+images/9ee1fc0fbbba92da7ccb59f787514921.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.35067576
+images/25e660e86e677b7de48d6c68ca6cfda9.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.44409302
+images/6f05b1ba0ef627c056ffea3749744b0b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.18647127
+images/964714b0a9634931bd704577d75c26c3.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.488252
+images/80b48491272d7b6d4ccf918a837b4ea9.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.5359633
+images/0afcd112fa2cbe046108ae8d2c310b1a.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__fusarium_wilt,0.38742477
+images/ae800ff7573bf29acd191a1541a2d59c.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__yellow_leaf_curl_virus,0.1680271
+images/b7d77a8d8ccc64e96b3c513201fbe0ee.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.43602562
+images/cb5d6e0a01bdbc5cb6484832af03603b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.32356495
+images/df4fb51a1fe2881f450b78bba5e53aae.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.488252
+images/dc713d8f565a0ef1d408c6a988afb5c2.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.15365061
+images/fd394b607d52a333697ae312210fae0f.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.5480075
+images/b50ce7a9dbd36f773590add5cb75ee14.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_miner,0.11616178
+images/55996f3c1e28af109ae0d8271f964dfb.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.27301675
+images/2f6d0d038112e81273de9608ca6394a7.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.83170855
+images/4d847388c1066d71ee70a88739928083.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.29249144
+images/e552b67718e0a447558c075413dd70b7.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.93610257
+images/48efe203fc64d6177323067a37dd4efc.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.5754814
+images/a7d6412682d6286ee40885a0b810eb33.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__fusarium_wilt,0.185974
+images/6a18c06552cc54f94cd8c00ad97dfd15.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_miner,0.21363862
+images/c860634931e21038a4a0b2a8fefbe7cf.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.29123557
+images/f106d2a34d9feed7c82a79e5bff8913b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.20206335
+images/f1701ac8b7174afad0e184b51ee71507.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.29600215
+images/4a9686071e19dd8ef29b3c8f27ce4b8b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.34550676
+images/61879f610deb3167a1a0bb1c2f7bf0ed.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_miner,0.4953093
+images/efc4ae4996c6d203104a8743902eaa17.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.20433155
+images/87211790c33baed33429c58e65865e26.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.5809533
+images/0cc4b8d1fb781c25faa0a0a1804a50b8.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.5636565
+images/4c49ff2d32ce685f8f489e5b7f572d02.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.42943725
+images/154bd61cbe18e62d06752261157e46a4.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.5661739
+images/9866d68cff646414468735377cad40d1.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.56338334
+images/35c69bfe1069119fe7549ce65c1c1528.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Corn__holcus_leaf_spot,0.23446587
+images/3ff783ae69e96e91be6276056658f826.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.41295397
+images/2224fea3eb7626e14e09e11fd02c8eca.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__healthy,0.55727065
+images/de9a8e593a7eb1c602f8111cce790e2c.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.31805217
+images/bbcdb44dd4c28d2407cccba3bb09f5f1.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.47524223
+images/44f59e1df40f0d05e77d3e95db4c68bb.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.3277951
+images/f04d2b8fc5263408bcdbb8a9569d2d88.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.52350986
+images/acd919bee58ca4f80be26f67af4a9f2f.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.42559808
+images/e7980e5df2ada1532a76967a9fcac2ee.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.15412
+images/bdbbbf086e8a2f4556f67eb74b98896f.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.2726782
+images/3aa9dcdfd99883b664a08e0590e09ddb.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.17498562
+images/dee0a84e7cf00d986ad3da73c498f7aa.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__fusarium_wilt,0.26191574
+images/e128f8b2137b811ff029b7f6949cd9ad.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.40890214
+images/d1522f5c2538f38b22d1aab6b08937ec.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.45393944
+images/a6ff5a8c2e5b64b999d2175c0006b253.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.26170033
+images/548a25e7a12238f90035d87180ab960f.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.36416173
+images/9d20e0bb32ccbca146e78fb4ac18b336.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.7707436
+images/9ffe6f83d644f5798a348461632daab0.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.4307614
+images/753838f09f8240a2f5778d64bdc0ed9c.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.69794154
+images/6072348280a3a8f26a1b369fce36930a.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.34758982
+images/e288bf9c2e36461bbd4d7b9058dfc462.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.35160112
+images/427ca0c005977fa4420d60c17c11fb48.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.5292715
+images/59b1cf5825ce1ba06ac45ac9a0125d42.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.19513285
+images/1e39a731dc103e1f019d6e7ba0dd678b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.33645093
+images/07ccdc1e2fdf832441c2677c3fa358cc.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.5108402
+images/9ce8ba5433c5cd263b8466f94e3bf847.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.8594265
+images/1a700a8bfc93c553f87dc85213095219.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.54752594
+images/7b52e68439bcc8c7a5a13425be5f3e9d.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.1524595
+images/9a9be79cd6d5944ec43b9fb06cb74739.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__fusarium_wilt,0.37744218
+images/fb0239a637aa1529978ebd23336b53a9.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.17766312
+images/e977e02883f3b1feed160ecc4e47a7d2.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.61916935
+images/a17999341efcb76be494e26f580cf244.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.56307936
+images/4a3b048d04acbf8c6b7b5859d752f0cb.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.44327
+images/d89d60d261b94ee1b3008f2cb69ee8c3.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.457178
+images/9e9118a77074c667fcf9a2611dad2fec.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.30774882
+images/ab93d2feda8045c160f22e3bc0d69df4.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__healthy,0.35895616
+images/96e6cac1295483ba294de6f5a62f978b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.17025718
+images/1ba2d3b746ca5835cfddf5bd8c38f139.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.5315596
+images/184f3d3fe7b506b346cd1b1093c9de2b.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__verticillium_wilt,0.19559419
+images/4d9e79f18fb9d6122734596d4feacc2a.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.40153807
+images/497466f89ddffe44c142082b69ff3ffe.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.5662536
+images/6cf6c8f47bf6a191d990f991a8d11314.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.39776728
+images/12dee4a0cce0225fa729a7b30ca17e66.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.31070584
+images/8711bd211866c4b9bc29e52ec292a513.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.78882384
+images/7bd490e5fafdeaab75322b68a4e34d17.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.4801692
+images/b3a380e6edb322b32c3d16d8c9a356f0.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.47881573
+images/ad7114a28211823728ffb34f1510fa86.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__leaf_mold,0.365123
+images/1149460ad612c2d6a49b8dc600e24129.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.41728103
+images/f190f0487e67a98300f20e3d2a03e59a.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.42437395
+images/36c6128190816c3a248355f12eecd255.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.42604762
+images/71b43f4bac0ae004402fd2b69386d5b4.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__late_blight,0.34265864
+images/d346ea538dcd6d461d5d6e0feff89baa.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__spider_mites,0.2543659
+images/c01bd552f8df1930fcbdabb97a369e2f.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.2155194
+images/1c739a9d8ad16ae325aa27cde8263f50.jpg,plantdoc,Tomato leaf late blight,Tomato__late_blight,Tomato__early_blight,0.395583
+images/bceb3a5a1ba00682e3fae2e094e75c09.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.46992317
+images/ffdc6aaa5d573b3e7ef742db707f71bf.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.14111823
+images/6791a00cda1fb4417a4d5ce444d24a8a.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__bacterial_spot,0.18161699
+images/a2954c590d3ffe0ee08fea6db36254c2.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.21214786
+images/23967412c14e70a99d6e82b798346ec9.jpg,plantdoc,Apple leaf,Apple__healthy,Corn__healthy,0.17282908
+images/fffb8ca727572d974ffae8fd46a8647a.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.13711563
+images/d6e4a36d89fa7c99fcbcf9abf97fa007.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.1857976
+images/77c8c93f12ff5647eb0e00fffd99eecf.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.47008067
+images/006197ab131e21eda7ec1c1f61bb4289.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.6661005
+images/e2d35b04c89334c93997f652a8f062c7.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.24258988
+images/2532c31dfbdd9fd519d9ba1e9c70059b.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.38068604
+images/bb48fe3d754b4021d10d0bf56961c3af.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.5011667
+images/3eddf8d835316362adcd9dd783795e98.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__fusarium_wilt,0.28731135
+images/990976f5e21c182d4ae70bef322527eb.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__brown_spot,0.16067228
+images/9419a57c169bf87debc0d7bf50dd99fc.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.14179403
+images/3de28085db4c165f609a3924a3e96650.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.15739527
+images/357b3b101afd72ec8946ad5c8931deb5.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.56973517
+images/ba67bf8efedb3ca9ced547fcf27c89e0.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.22801113
+images/5740502d04458f7dea740d95ffd6517e.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__yellow_leaf_curl_virus,0.25743935
+images/a5f63f05816936fd0b404959fec40d26.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.2610497
+images/069b50caf79511797ba07bace1a347ab.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.15697989
+images/e6f2c120f787f5c90ca2105d2ff416e6.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.69007325
+images/81fb193758b806c09b09f50e39597919.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.42477623
+images/46eb2d3e20e4e6549ce90f2887161443.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.1430248
+images/e23e2e3900bf046ce3c0dd2454c92a1d.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.25540692
+images/63eb25f60440a2e48befbef84d0a6771.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__fusarium_wilt,0.28156725
+images/d31240b2c183b5c59398a1203a331402.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.28625235
+images/f0fceb6bc4e10217a121df3fd13a5c02.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.51474684
+images/327f5f35136061fa663e9688269e3aa3.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.33430055
+images/371c24b85643c65562daf509f27fab43.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__fusarium_wilt,0.28974134
+images/e590f5d50b4f892c5b5d6a73fb2c5d08.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.6520595
+images/7e8ea1e31f40ca3d49e6532ea0738c3a.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.37753713
+images/caa44d43933261f18ca2828063c7c07c.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__leaf_mold,0.29442757
+images/7b49bc87826932b87f3f57c13d8be0d6.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.3400692
+images/807dd13dd27823edb68eab3e469b6a9a.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.20536563
+images/c1819b813e126eaf6bb10580416b135f.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.16435699
+images/1357e733cf822a5891064a7cec39c803.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.4062866
+images/ae046eed082ded9a0bdd8f5b442dabfe.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.21811199
+images/dfad7c906dfe56591bff9d31396fd830.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.32090402
+images/4aa70e9038d63fe9c2d8f80be3f784de.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.382102
+images/902ffec6266fb453aba309ed31e13ab9.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__verticillium_wilt,0.25474632
+images/48d1639dc49373a7adbaf5ca6f07ac1b.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.35900456
+images/2d59d5288ce8c12ea14a92ad46ce5760.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.19525576
+images/5cca3b295308f587d8651619e7383568.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.41479248
+images/c3b86503cf2c1625d7c978c62c7bdf0b.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.2523478
+images/867389103b3ce54d536fab9562ee03d9.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.32164067
+images/3507f7e67de6fdeaeb941a16b1859289.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__bacterial_spot,0.27036434
+images/d0ac0a385c90566fb18107affadb8d67.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.17722997
+images/1c0d0882aeaf8ef4b5e00115feb4018e.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.44502172
+images/de32f6339ab5d1fedf090c984ac1f68c.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.26356652
+images/9493d54b46fe1956743d15cf9446c3fd.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.20696545
+images/baea7dc2f3e63f674dcde8b387f1dbdf.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.15096529
+images/484471af390f40c86bc41a157e54f548.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.45825452
+images/0be82927f1437f14f0e0c69193cc9147.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.17040646
+images/ef86c7ce5115872a95c899e5e3ba87b3.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__yellow_leaf_curl_virus,0.3257724
+images/977a0e840e95d4b0ee8ec249d4fa3d57.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.19929588
+images/fe032bf8330a0787ce923cd1c21309cd.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.26889747
+images/b5150a7d96cc7fe88cdba22668a9026c.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.3227905
+images/5ab0428970a3627d15404129d39fb754.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.26572445
+images/d086d3b3600215c056817b824f97b8d2.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.2997285
+images/6c2f6573983d7e18378e12eb6d0d1a52.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__bacterial_spot,0.21979527
+images/55e1530805ade2155432887da2bcc450.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.3293027
+images/b98da111e897e97bec2495e61beef27f.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.2023387
+images/e5d3d70a59ffbabffd1a721c1bc6cf67.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.23369417
+images/0c5f4e85552b64b51581a24883e28a12.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.31676394
+images/4972c5442da6b1686c1315a81714ced8.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.3715818
+images/45c2843f6c3306abe3424f83a9dac8ce.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.14469898
+images/0ab25262c0bd36eb27b00d0b1d6c4548.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.11984601
+images/3859c61df5fd921275e921a5bafd4e9f.jpg,plantdoc,Apple leaf,Apple__healthy,Corn__healthy,0.16440442
+images/71ce59f02efac8ff33f2a0fc2cbad518.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__brown_spot,0.15910324
+images/55f6a06dfa68315341d470aa80c94301.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.41222706
+images/9ec610e09c9cc4d7d2c3777ec5325d9f.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.24523655
+images/174ceea2c84d72eba98ec6eee622310a.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.17472088
+images/16210785abd9abeab67eba70f3502401.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__spider_mites,0.25132602
+images/3d43414e1ec4f392e1c855467cbedbf9.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__fusarium_wilt,0.18160117
+images/2fb6b0af66db311e2e8423f6933c7999.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.2089652
+images/d55f5444e2d1118597893d8ef8f8a170.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.19973084
+images/4d2a9d7b2bb277911a12461b4a599f09.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.28044826
+images/d79963c897219e9362ea13ceedfae1e9.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__fusarium_wilt,0.40316868
+images/701c3aef6f24ea7a7158c04a90299568.jpg,plantdoc,Apple leaf,Apple__healthy,Apple__healthy,0.13157949
+images/3c35d65ce33340aea0e23efabde7dbae.jpg,plantdoc,Apple leaf,Apple__healthy,Tomato__healthy,0.38515285
+images/dd4b0280655fffcafb6f20d3f5cb37e6.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__early_blight,0.27752727
+images/4232f284234ff8671e6a05b1458fdc05.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.31624508
+images/aea1212d9b1e6104c01373fb04bd72a6.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.6946181
+images/c484aaaee817fcf02125fd5d07fecf09.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.22591925
+images/22a16fd3bcd911a993fcaf2ba8e14981.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.2837942
+images/0eeacf59898e2408c96deec23a538831.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Corn__fungal_leaf,0.19146958
+images/581a6ec9fe5638f4d63e916d04c2e863.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.31269008
+images/9d7a909766e27c2ab74caa92423e9a87.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.6895677
+images/ba0b16ab5cbf855e025403eeebc6da9d.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.81680965
+images/c3c8dfe65eb038bb6f2641aef753c4f9.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__yellow_leaf_curl_virus,0.16950244
+images/2b105a8a6cb66b6f8628a21f38955b95.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.64559233
+images/94444a9eb7f37a0a76ab91227b842f68.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.38692695
+images/796f649cb28b7a8cf0f1e78cc0b05e9e.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Apple__black_spot,0.34994042
+images/c3ead6d87591fcb54bdc7fb876f8da9f.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.30143136
+images/207a4c33f3bb5247252e6add2aca3ecd.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.31468546
+images/6bb9491185d0232d5cdf0cfdf7856bff.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__septoria_leaf_spot,0.16698879
+images/67218bb7d0fcac16af25e6fb490c5dc9.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.24424894
+images/48c950f0a79dc913e0d682fe66f62663.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Corn__healthy,0.14281854
+images/8f5ecfa32d2a7145b6ee70dd4f792389.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__early_blight,0.5197884
+images/77a6c13a411038cd240e52498dce4c6b.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.17192037
+images/f43753619ea32c81304e4bd8c4c83fea.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.48378462
+images/4d9e5a7566d32934ceae4677ebf01319.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.4982061
+images/22f56dbb5fc25b1f337239f21c60f815.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.328245
+images/963751e79cbbdac87eab42d9fe942bc0.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.32078975
+images/faa5f0b7c519980f2e521f6a6ae1958d.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.83415675
+images/cba979428feb1dd44fcae40a607f9a28.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__septoria_leaf_spot,0.7171246
+images/f3f99a2b5cb0e9262d2f1bb5539ef530.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.3548197
+images/f6ec9c7c880bf1b29247c73ea9183a0c.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.26218435
+images/aeaa9f7ae20e19ad4d1e786714ce77bd.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.26306343
+images/a2ce1b31e5cad21e96c296636e35cd40.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Corn__holcus_leaf_spot,0.51576173
+images/b0a67509c8b4b3452e4e1f88f1ae1d4e.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.31030357
+images/877014aa7f456791ff7a365d889086ac.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.43382594
+images/041dfba47050618871bfcc5aff156eec.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.17696366
+images/c0997ab48f97bff4bbce6194700ec0d3.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.7402986
+images/2ad0ce1e14dafd655566e3c3d9056769.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.31727427
+images/4bd8cf638aa0a7728f8a5d13e1913ece.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.18557484
+images/82aee4671cd45c0718f393303096f76c.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.19165422
+images/2ecdba20236e722f7155ad6161bb5766.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.46783283
+images/270e3c50b2e3cc7a6925b918e0201347.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.32750243
+images/7f5f40e761797a0453572b470f5e27dd.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.25106317
+images/8e6b8636d52c4b9a976dc738a0bfefea.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__yellow_leaf_curl_virus,0.33834478
+images/5a9a05e665ac35dbd6f9bbc78e4b0c0d.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.25604865
+images/4c01105bda13d458422614b4cbfa7629.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__septoria_leaf_spot,0.23908976
+images/b95267428be8cd97cd5c00a2acd0c464.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.210527
+images/aa568bafc9381b924272a9e1387efb20.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__early_blight,0.24919116
+images/ed7d621ee1fb53273334c389e109e4bf.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.45477605
+images/1d031435ac4b8d72d918eb24a76c6632.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.56493396
+images/41d04f667988e9ab5885f1395dd03c93.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.2614622
+images/723414238b774346f34e184fa4d88ae4.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.40952587
+images/95cbf691ede57b94a597c3c2dc9c6136.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.8790882
+images/8b3e41b1139f14c24ce5cdc566130277.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.5312217
+images/4d8c8dbb450544dcf9d16abc6f51aee3.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__leaf_miner,0.26351333
+images/c214cb7f55a30968894585990779cf99.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.82030356
+images/2f7c91947ba04be03dbda300c3ff6b54.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.27927744
+images/f4b1a42002e8963b505c15a906285e20.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__yellow_leaf_curl_virus,0.49072558
+images/d351d9401e493762a9eafcd204135b4f.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.31295252
+images/12203c5faed9f4162b72d809d33069b8.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.49504995
+images/fcb41691da6adec718ab1f95ab8afd37.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__fusarium_wilt,0.36148697
+images/c82859d144397c52848f1be7d8d2e715.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__leaf_mold,0.7187693
+images/a54d98dd3bc277156f207ea12634ac19.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.6783007
+images/77f7324d239261336d77c870a2e2df7a.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.16069247
+images/fc4e161e4073de3c4536c6231c542219.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.5886657
+images/5d82b04f12385bf97130bd199f1a0ac7.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.29975086
+images/d866a69a4cae1caa94def5ea1f7e6d41.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.36808586
+images/2f81a1799dbe90f3149b467a946a9b1f.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.21495017
+images/5d41f6d892742eae952db530590bf5d0.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__yellow_leaf_curl_virus,0.3995728
+images/4b54e8dcd66f2e85b83bc1784b8efc5c.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.285066
+images/0a96e37633acf6b2a42c751873d5be21.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.60856014
+images/4506935be828f31f1ec9b31c0fa1774a.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__bacterial_spot,0.24334908
+images/19704bb430c832502eb9ca0041e7da9e.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.64592636
+images/7efadfce56e6626e47b0226a6f0d44da.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.32192588
+images/8a115f774d821ec31391000cb4f4e1fe.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.7855238
+images/79173e9d2fca078a10b2e1a3d2ad91b5.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.20750426
+images/bf235d5bb2e0b535bd892ab07495ce5d.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.8174905
+images/94ccebb3024f51229b492921fdb71d1a.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__late_blight,0.2577936
+images/eb961d87f4edc58c6407805cc6a5d5fa.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.32554495
+images/f24b41f561ad6daa96840ed61281544c.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.57826823
+images/f2777cd937d82dc4b36c70bb5390f254.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.26734596
+images/4eb93b7ea8fcc353fe6ac5df8d6401cd.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.74188733
+images/39751cc21d33631c87b4b5d679db9b6c.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Corn__holcus_leaf_spot,0.141345
+images/dfcbeac915d8df0fe5946da644421d68.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__verticillium_wilt,0.22070694
+images/1c59f8b170347839b87d6ce6e9ef4b7a.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.46792507
+images/5c3ead26603eaa72358b5abd88018dff.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__spider_mites,0.6818708
+images/55bd63672aba863ec5ee9ebd452c13a8.jpg,plantdoc,Tomato mold leaf,Tomato__leaf_mold,Tomato__healthy,0.22944401
+images/7add254d875e1703aed13436c4ecf703.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__bacterial_spot,0.2387819
+images/8294403a8e63ec0e4b1cb219d01d2235.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__bacterial_spot,0.30541447
+images/99f7c4c8a75b609f39d29d89bf389ef4.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.3012999
+images/a226c3d2d576d240e67adedae6dd9a10.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.44612724
+images/f7f8ebb8fa1097337b94e17f9dda7ef0.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__bacterial_spot,0.19532403
+images/4ce98fccd6442f6a93760eded670c2d1.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__verticillium_wilt,0.21542643
+images/4ab9872966f0e011ce40bace2ce6da2f.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.32960314
+images/58b4b83b745763795cc595dfd0da3be8.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.21634603
+images/8529d9011df9ede3ef162b0eaf01e5fd.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.36905903
+images/7e871747c7127107c181670629241e11.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__gray_leaf_spot,0.5196998
+images/4891624b1c6691bef799847eb71cd36e.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.5792947
+images/38c38344babfbb8f483356267369fb60.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.28788984
+images/21207c9911a6bd91f18cf0ef17bc5aa9.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.43784255
+images/7895df0ce384522f953c80f2aa3bb2e1.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.30083507
+images/1636ff5576ca58890d0e14eee226df30.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.36149794
+images/90d736e1c18c42d9c3a1cc1137570144.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__gray_leaf_spot,0.32589245
+images/415931a39a867fb57d3efb3b4cc5219d.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.3703779
+images/cf559e9e5f4dc7698c11a30e74729227.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.5251316
+images/270cf1beddd9757bb70cb989a7ae01a3.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__fusarium_wilt,0.21208099
+images/fb0e650a73f25dcf0cd5866ed3db6141.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.85050905
+images/df16cdb35ac544a5996437678c3f95cc.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.21676537
+images/d085ff9f65b68471b0a53e94b9e15e34.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.43005064
+images/0f240f33b374fb51af2686bb44fd7070.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.26305968
+images/a6fbb8c71a7a525db99e77c0e75c37d4.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__septoria_leaf_spot,0.1905999
+images/63487262a1cb8d92efad615a53e79921.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.70761746
+images/fafc12cffa95efc915c32f638f30875d.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.54727685
+images/73d93a06364f632a09ee3bc72e3184c2.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.55931175
+images/01c8e1d0c379c95fd90b9ea9d39c5f69.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.36979005
+images/e19da670da2da3e60e854f291fbfbbe0.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.27449402
+images/1f4356087fdf7e5ed7642cd5846ad8b8.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__septoria_leaf_spot,0.3068792
+images/904cffa79efd1423b2daa05e169a0024.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.38398474
+images/d25e6d78537214846833150e069f0afc.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.26243633
+images/39be0a3e4cd426c96b86091e24fa42c6.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.17526305
+images/b0eb54e0df8b072ee69fc34c5e22fcbf.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.43341106
+images/5eb7ab216b88afe1beec72cf1f33c7af.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.7293618
+images/4f46d9dc3dafbf608c4b2b46871f0114.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.30934685
+images/1248a142032a39ac212446c17408ed82.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.47648922
+images/3b83f4912ed6a14a14f88a10d1d2e874.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__leaf_mold,0.47137836
+images/45ab1108177492aa310fb565beaa621d.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.16753665
+images/5fc7f1579da313dbe8acac6a74a64a7d.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__fusarium_wilt,0.31267965
+images/e00faaced1a03e45e00ce936240cc164.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__gray_leaf_spot,0.2868114
+images/b7ea077965d7733f0d85c0178d0553fd.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.3015907
+images/62de8404293ba2d1777dd716a705782b.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__fusarium_wilt,0.31403908
+images/8d61c419f7b03055476087e755d1ac73.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.46161836
+images/eef15aec00491721fffee7e9c91a043f.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.40508235
+images/0aaeb0fa16e8ae7c840755fec2917447.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__bacterial_spot,0.23385425
+images/a89043715728f92c8c86362097bcc6e7.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.26175064
+images/5e4b05658fea1bfd79af4f043a82f97b.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__bacterial_spot,0.30083048
+images/803cff576aa1ce57550fac43e6803fcb.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.26500043
+images/43bfc9f80c18e6c7fc7ec43e7071b018.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.23985179
+images/d62538ba61e2080c3c460d8fe3408ef8.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__early_blight,0.5238302
+images/0344ddcc69a9d0ba5b192fb35723f171.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.32169408
+images/10f29bb4c3099fa8184cedd0b437d645.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__healthy,0.40130794
+images/3cfdafafa472cd8a2a60b090ce4ae4dd.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__leaf_mold,0.18817084
+images/17bcfa59737a37128ad801b02d1bab57.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.7869813
+images/683e50e307c154a9d4ba47c530b66632.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__gray_leaf_spot,0.28945404
+images/57197964d7b68e165788d090358d35e1.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.2160849
+images/909f5c3f7e3d6d68359715f942649256.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__holcus_leaf_spot,0.6708523
+images/7b1f729961aba974be540c3109c4f350.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.5428879
+images/9e8116ecf4e7283a41bedf7e082aeb79.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Tomato__septoria_leaf_spot,0.35858256
+images/4a9664a9c04f75ae5418f4c7efaf3958.jpg,plantdoc,Corn Gray leaf spot,Corn__gray_leaf_spot,Corn__fungal_leaf,0.31677708
+images/775d2b57bf4560b84798f44e344f68c4.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.8625103
+images/bdb5d86cfe8277384d839c2e49bde1e9.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__healthy,0.2585877
+images/73e218bf3c297a29c8b6bfaacbd7080b.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.54201573
+images/cbb9dd083076f9542d7ed456a4df528a.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.80748415
+images/66a040b8efa44eb9527f470d353d3b31.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.35697016
+images/911d9730f57a04eadfb3ebfd0eadb913.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.34655708
+images/54c90063aee4bbc8bf1d907d145a7851.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.19091955
+images/b1fc6dfa7c88bda744d09089ace9a074.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.6145135
+images/00794a9bd9ca7f02ef5c505913d7c3d2.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.48799983
+images/574895f7ca354d6a6d24100b7839a497.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Apple__healthy,0.1663737
+images/283c0e7f1c01ee259990675dae068313.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.47648683
+images/81d5be82361bfd1fe77a1800566116ac.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.48073727
+images/4f33e4d741071a096fabad893e578368.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.46343964
+images/4be1326034f439567d89a412d3afb278.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.5809648
+images/e4494fcd088a8f56b98fc696e66f6b8a.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.36826628
+images/0fdb151a18847e09b96fabfb0a0b7ed7.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.71008134
+images/529804142681eb0bcaf4596e73bd794b.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.4648884
+images/fb28ea60af8d88f14f6f8064b1d38fa9.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.96143925
+images/946f04e7179016486b18faeb44e61409.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.43820587
+images/1382125c48515cf1b307e55a2b2566a3.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.15869144
+images/7ceed02cedccc90328e25d10a843da02.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.3798669
+images/96f0995a1e99ac3dfcb7917fd7355456.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.43653062
+images/9ae4f727182c895cb2e0abcb4f420079.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.576825
+images/747ce763524b136e0ce42f799ec6c4e2.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.39753932
+images/561410c7347ee9e6503108cee962cef4.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.3046608
+images/9e7631424c358f34b781264b8c6f7012.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.77973735
+images/73a8b9871c7590581ff8bda534ca635e.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.5831971
+images/195eba8b04a606b6bfa626aff62911b2.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Apple__black_spot,0.178444
+images/a95d811dc784f6205a77065214a518c7.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.30482888
+images/dfd891c51833a944e4fcf780e6d8a040.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.5328988
+images/26ff277afb28b17bdf729471f45e0dd0.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__verticillium_wilt,0.20183212
+images/af5ec86d45757faa270740c2e2295d96.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.46798676
+images/e117bd767a09bd9ebd24090ae48c0db4.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.37363827
+images/92cc5022e44bccb39275d49cf80ae87f.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.40710777
+images/db9199ed1f9967267e09c51cebeb20ac.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.1535433
+images/f8fc9685857320cfecb0a267bea1ee3e.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.38242579
+images/67e8fb5e7c56474ba2195988068fb4c5.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.32549265
+images/e367de7c0998d08f296f038e2d05dff7.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__fusarium_wilt,0.35324627
+images/061bf61cb6e520c9c8d082d125fd0a4b.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.86890507
+images/e5f597e1c910190bd536181c8440aa45.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.67795527
+images/193a9498aac91acff1002c3e4b3ab293.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.49867764
+images/a515bdc575f4e2a85006a718beaa0a38.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__healthy,0.25539267
+images/b22c816a86bc1eeb6de7c92d366f683a.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.6561327
+images/3b6bb521d95399d8c45ac1e611acb242.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.5230917
+images/75b8e50fb1eaf521f63f640ca2409a22.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.43783876
+images/3bee34f4fa717691c74b6936cd145253.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.3677914
+images/1710f09b06f6dc21a3f6dd0ad675072b.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.6728767
+images/40cf2dba4b17de306d78dfa62aac01a3.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.68005586
+images/2bcfc7be2e9b01276b9919a1d10af3d7.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.59878325
+images/07a32fb73b7ec3a67a1205b47f968144.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__bacterial_spot,0.16751751
+images/ceda39db60bb3b9fb470333c9ea6e6f8.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.37821227
+images/0ffab1ba1056b4c3765095b5382095b8.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.8530025
+images/e2533442246cefc26fd290e4aa289190.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.2593162
+images/c4992eb508dbcaaae6991b966252d718.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.5439523
+images/2f268239adb73e68353a809f3b982335.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.6284443
+images/41ebd9d0acfa81f0b98a416568723b2d.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Corn__fungal_leaf,0.20023143
+images/dbc62cfa69ba89ebeada2ef574398b84.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.74134094
+images/98088e40a587d61de8414797e2f52485.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.7573247
+images/7e6c671ba9223ed0c8487be69c194bb3.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.4951762
+images/0cf24da1890a3aff251af42fcc0e8fb5.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.5061983
+images/2fe3ae1e3cf562f0aac2092f5e0da7a4.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.6781383
+images/67e3733325b3fa0f4197148a41ace97d.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__yellow_leaf_curl_virus,0.30583182
+images/2042df64c80230d16fb4f34ed38261e6.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.44051647
+images/ebe1b7a103df1b7739ae29057495a969.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.48869002
+images/fb6a5c7c25d7a9cda42c3790dfa74d9c.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.2969274
+images/cd7f7dba42e2bc3f1d144c67b3808b46.jpg,plantdoc,Tomato leaf yellow virus,Tomato__yellow_leaf_curl_virus,Tomato__spider_mites,0.2586995
+images/9d21681872d34a5e3bf75e563a28d655.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.5445024
+images/1ea7645d22d1260309592c54b282856e.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.51359314
+images/0991a16047cba3403d9e38d51272e67a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.2943179
+images/7075879e50551d04ac9659222efd05e8.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.19246833
+images/2adc0a45fd1cc993914d097ef7a7d45b.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.25820404
+images/eac10419b9223cae8c69b6c549c3dfab.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.19683635
+images/3e49f171f970440e7d9fee0cde7406be.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.46571514
+images/8e30313499f3941339e0ac50074d3582.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.732671
+images/3ac542cbceaa8b0d37be0097e6302f25.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.5336776
+images/2a8951c9b23e8d42e66af582f4c024ba.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.7330506
+images/996357891ee6ec85c10f5eef3039c130.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.26853642
+images/a99e9d4d65cb0d7852d20e72f628a2ff.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2021805
+images/52925b36ac6a99c180fcbe1fc1ad4dc1.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Corn__holcus_leaf_spot,0.2416805
+images/814358a9ce6040ea6b03864fdf1e5a79.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.39741552
+images/00f91468b7ef30694c10d5de91d650bc.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3029285
+images/67d135056cd81e2a5748d419d5e43d6a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.38319647
+images/5d7567eca882e48a5345780c8130eb17.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.30746526
+images/dbaa6e5ac389a2a32b3d3c65317a3d6a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.7878363
+images/df412e3efa16a68a20df541fd891f131.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.1606105
+images/d24e56a397c7b7fb6d743767ba173f3a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.76067525
+images/93a74a5d93ee5f0cdd82e1c94e87006d.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.23946366
+images/c4666f7940e8db54f3958830f3846c0a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.26754746
+images/bb3cf358590742f0a063e77d1df92c47.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.36769053
+images/8c41e0be04f8815006c4ebd9df1f4c89.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.43517137
+images/fe27af68e35f95de11730c421e54d138.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.41446996
+images/eeb3e13b19782e5496179807c4ccc67f.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.5051173
+images/863eccb758d3a4ab3a0eb17a9d18ef6e.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.4741639
+images/a12cde80d574431743db47ee5887f7e2.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.7377192
+images/2f9c4bc2b8b9c470c8df385040eb5cf6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2968433
+images/f88d519340ff4d91c87112975de85ef4.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.4856241
+images/963e30cf32e79ac3b0e84bb0bad86e51.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.44568878
+images/127187db55c6c6598e836c6efc9c42b7.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.715729
+images/d90e3fa037580cb55ab40d40dd4ab3b8.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.52731764
+images/b39100ca02d66927473ad7b12fc7e8c4.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.49548572
+images/2ad58b62d32e4aac7fee58751a8a52c6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__yellow_leaf_curl_virus,0.3258552
+images/9ac71b76d6be1af9918737e00227ddf0.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3032251
+images/60b34856d753669af6df5245c1a0f6e7.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.49442592
+images/74926625cfd6973fc585e2c15fe99e82.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.20550834
+images/77a00cca9d4b5b6446c117b1d6157389.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.86621845
+images/4031d812d77e8dbbf7d49d37bcabec93.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.4512447
+images/1611d6285b06963c22afc4aa9901e8f6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2998808
+images/f93c985eec300eb3777a1126629f78b3.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.321597
+images/d818a000ccb19e07c176c3e33b39d864.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__brown_spot,0.19448799
+images/1edd5562f5d85b8b143f2d89b1d5fac2.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.47067353
+images/b23f69281a4edc29cfff36716aa52faf.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.39301538
+images/2c2931b84389b7b9de0a120404eca586.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.41526178
+images/8c8c3dd49b91736c081dbf6b11de294f.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3873642
+images/32fc118df96597864c2af2593e90963a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.3636524
+images/fc88cc4f6ec0c22c0d87f843fa4e5f6a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3911134
+images/f441d6f996650b57ee9f54d95a4f9d51.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3531075
+images/96d17c29f2ad43524917fc318057bf48.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__yellow_leaf_curl_virus,0.3258552
+images/a4c244a20e9e5d965a970e0a533a38c6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.63174015
+images/a59779ded561f38c106aa22065c78a94.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.5780645
+images/c90873847d2d60a6c7f13232e2f1c177.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.16964845
+images/422bf4bfd038d7ac8d61f380593ebff1.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.45071074
+images/e7991b5456019b105f3bc901b89c1fbd.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.22083916
+images/53a672e441da56e8f23c3462f853a6ef.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.87537
+images/9cc919d8a97499718bd18e832acb91c2.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.47216198
+images/7022eb1a0f47ff6701f8de4029e6077b.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.9282429
+images/75442751b6986fdeeaf0f9c5f1c52537.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.5066036
+images/387509336fe66cba6f503dd2d3aa7bbf.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.32582715
+images/ec094106e0f16a9602348cef115b2c65.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__yellow_leaf_curl_virus,0.32068324
+images/d6fd7fd32f1c9c487dbaef9906240a35.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.2752392
+images/c6119efc586544419b3422fd667adb77.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.8531889
+images/8176cf896add2c5169551782ac9e8c76.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.80216956
+images/1b05b1c8eba89397267536d5f6d41d58.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.17937858
+images/9e67fa3b086ff540dd4e4ef0914734ef.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.48292866
+images/2d43fbb8c553e5452994650d9a5ac055.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2674169
+images/93755ab9163f18e1dce5e19ea6715de5.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.2910764
+images/0750e326164add5ca57c98d364664cf8.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2045072
+images/dfdf2c3bb94e79c64f3ccf8154e87ef5.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2856998
+images/819576e6ff531d09f2ae7d4a5372a016.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.27246442
+images/3ed681f7afa0f9bbbc097f2fc0cf124b.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.1952607
+images/cd7a1d4990880ffa41ed58209ae98ac1.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.32486522
+images/fbcbcd01b1dbffd15d7deea898bd94ba.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.6122949
+images/6b4550abe4c1df6beffef8b5553698ef.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.30367976
+images/a4d0dfb97c7d39bcd8a61c2d1124d818.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.2957676
+images/7d22b07171b88ff9e535e6e60a0025df.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.7408631
+images/7c3a3edc85edfcbc4af994b6ae82ee89.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.6484414
+images/dc77102132ac00024c1f43e8a1eb17e6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.3025514
+images/b54a9a22db0f7b50989d487007bded00.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.23712455
+images/30ff995e2c50886faca39380c02dc7ff.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.6566131
+images/0be2429ce3ad0954f3769fbfde488315.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.85641193
+images/7324fd1e058f5cfd990e68ada54faa57.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.63037336
+images/df93f720f55c93caf7dfe388e8b85e49.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.6106907
+images/3c4e016992b66fa33681188e62cf3872.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.6318691
+images/1299c684df99674809d178be2ef26584.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.19254154
+images/521eeff5d9bffb154fd91d737356ed01.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__brown_spot,0.45262688
+images/2bfda7d6cc167e7f350db05bca98eb90.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.5495672
+images/a2114c28ec69b516bdea655bab0a542c.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Corn__holcus_leaf_spot,0.27515256
+images/3e1099700516c8be2090866c5fb47ebf.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.65118873
+images/52cb9350d804cb47f33dd898a372faea.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__fusarium_wilt,0.19207169
+images/265c7d60df03b2afd93f41022c89ebc9.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.5480428
+images/7a070673f7dbc9b4439934665fec1bb0.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.37685767
+images/42dbc5d816c0adb56eaf177568eb6ca0.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.5699645
+images/c46ab3f911fc4dccc3ce8646c390f78a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Corn__healthy,0.14940542
+images/53fa795d3fc8b68c7aedefc3200f1e70.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.6886253
+images/c829aac8caba8099bc36e61b1590386d.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.285284
+images/d370a6dc424fcc78142b80324b5c3a0d.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.46138215
+images/83dcea4ad5df89493a7f43a88d2a8517.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.751585
+images/7620695c08151c52a7ba48dbf5355022.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.43988228
+images/34702ab0a40559d84bd583489b71ac4b.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__yellow_leaf_curl_virus,0.2227718
+images/21307d7575661d196bdaa1403ca48dd7.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.45938253
+images/9b76d6faba3689531972394049afec05.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.8939412
+images/c13860a910e2565a3ee7b146124c99ba.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.44350663
+images/32c6c51dfd999111f1a5c9d8f86acadb.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.30762556
+images/0cf6c78544de55dc83deeef62f44f376.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.54466116
+images/2e3202f62e2ccb6d4ce2838ad76d6a81.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.18642566
+images/cce616f7559fa60957241e767f5ecc7c.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.6901686
+images/c1a5fc772cb34cee74d2eb0efb653e1d.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.5846883
+images/e19cec566889c8eb00d7270630d4d43a.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__septoria_leaf_spot,0.5574112
+images/d740d81b1b177fb1f3bc54bb1e03f0ea.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.32456577
+images/0c0c8f4e2c5a2fcf5cb27bc7815e5b55.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.25505093
+images/1c778f04f8256a201f79ea6e02211a86.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.32982823
+images/fdb0c43873a2276027cf53ca64890893.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.36427438
+images/c7658d3d693476e5caa8c9521f4f273b.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.42693436
+images/2a77257ef365a868f121f5c688f687a6.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__verticillium_wilt,0.20566647
+images/3c36c8966677ede45ac9f4bb2c87d476.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.22320351
+images/e2eef39e77dbf6a635c45a643212f2b5.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.40632698
+images/5012d76292d48868016a6c25dcc5e684.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Apple__black_spot,0.18392548
+images/dfb6ae9190cbb722802267f142bcb665.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.17774165
+images/6a6bcb9cadfe5e9338b472308cb746ca.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.593431
+images/ed0b688c5ce1737bebd5425fb12b3dba.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Corn__healthy,0.23482624
+images/aad0746859c0b409a6c854f492c87190.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__late_blight,0.36572325
+images/394ddb0381f5fcf992b6fa4d811299aa.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.721964
+images/296a27ab738118b91966030de2446c14.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.5295303
+images/50edba8e5fba4ba644959dfb5ef25a89.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.8371083
+images/5102ffb991e24ae62df3f84409960b37.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.80630344
+images/80acefb0d148bbb3b9975564eb483bfd.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__spider_mites,0.23622572
+images/3c1889447e069dda1f03557341467446.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__leaf_mold,0.23319979
+images/5127da2b43c3bb75d6e1369c0f951366.jpg,plantdoc,Tomato Septoria leaf spot,Tomato__septoria_leaf_spot,Tomato__bacterial_spot,0.2603897
+images/983962ed9eeed040cd83867913a7b466.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.54314137
+images/1415a7dc8a7e09e5968821073af10639.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.78172195
+images/93d0fcd229c89b9b362f9d9b5791ac30.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.39589506
+images/350a7045f0242f9f0d95a67704fe7d25.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.7150252
+images/91c4beb3f3fc1214f06ac9fc2a1d0544.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.30954528
+images/6bc3fb3660e0cc21a0264ba45b50d8a7.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.62001
+images/584580e02737ff526cbae406f9a45020.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.35548562
+images/f637d931caffccd778cecec016ff4c56.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.8132682
+images/d39301a651460c7ad0990a7fe698f7dc.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__septoria_leaf_spot,0.76312745
+images/cd6bd06e92ab411a01401045483bcbfd.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.51778907
+images/a2bda3ae1d5bb90f9c09d05ba71ccaa2.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.37234414
+images/bb1ae5c222e5c913436482c331286aa7.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.124193564
+images/538b5dbe04d3dfbd23d76097ef49a004.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.566808
+images/8f426608c6fce525368ea3c25f1a5108.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.7518976
+images/b7c5e35c229985ba76b9051f178f65bc.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Corn__fungal_leaf,0.20423432
+images/391a51d7f3e797ac53dbc527542537ef.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.18819582
+images/64d8e2cd0daf401b140caf3be2bdaacb.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.16813217
+images/a5003ecd7c0172b40c759c58cc1c5733.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.15470403
+images/06b1b3caacdc974189d0d8144d0a3f88.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.36299723
+images/fa64d22c56c925f7485ab4a53419f1fa.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.2058912
+images/7320c9d188488d20984dc0d051de27ba.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.15918896
+images/6bc90da5c35bdcd50540fb72307fd2af.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.13775766
+images/241a6737f2e960131c389a9a76f1d5f8.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.7585335
+images/14611750f3a418ff9ad9583f817ee226.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.372461
+images/c5011a2a5a3cb1a91687e8c5da7faeaf.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.15267415
+images/7cc8b4838dd35b78584722d5ea8fb2e1.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.84427226
+images/caa738c5682c286e53c798de22ed63a2.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__septoria_leaf_spot,0.35309026
+images/7193983adaee5c086a29a8243bd351b7.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.41415256
+images/62142193717aaf8ea8dacacd8641a074.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__healthy,0.35984832
+images/90660b1d43fa99819682f693fa20f2e6.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.20038667
+images/6db0d624e248d478f084953fb322c74f.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.6081557
+images/b3e75238c93b939e483d5cb6f72508cf.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.35677314
+images/2509b30860ef2b4ca5225a1b08673ab6.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.5830605
+images/71834a03ec74620d0fef6896bd3a88b7.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.30567628
+images/fbccd4125bc05fe34108398b6172d216.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__early_blight,0.15013379
+images/6fd7f4953a0f8c3668e4c51d7cb528ee.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.24911582
+images/15434c7c17d5b95ce810171a3916563c.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.33939525
+images/a9866d68cbcf65e80f6d698739947cfc.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__healthy,0.2536837
+images/8cce2d2eb284237674c4dbca677e75d7.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__yellow_leaf_curl_virus,0.21392414
+images/893dcd5c1929b116b7723944cbf73b31.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.25867283
+images/c98b43ff73245d406a00d074c22c57f8.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.35584915
+images/85fb5b42ca9c6bb136263e9eed099d0d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__yellow_leaf_curl_virus,0.19349399
+images/12ac88a17e6ad1be6c444ca32fa4dbe0.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.7225307
+images/a10e62f1f7557bc7e3fd9ea65c7ef5b2.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.7237669
+images/b626bacd697561bf6aa5ca7d1e996f96.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.62984055
+images/910d313766da1d1f701f6d92ea4153df.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__healthy,0.24832855
+images/c7eb4dbb910cc9a85bfaadbf45d0a58a.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Corn__healthy,0.16183874
+images/f93860b40dde3d9e04a29c5a24d06b88.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.1832116
+images/f420b1274c227bf07f905a053ba5952d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__yellow_leaf_curl_virus,0.19454277
+images/72e91979f3570b57fe521ab27ff4ab47.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__leaf_miner,0.19619194
+images/97e93284dedcf372b3cd010cba8c3d38.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__healthy,0.19752592
+images/bf3cccc2360a6df05ecef83c42771282.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__yellow_leaf_curl_virus,0.6551879
+images/d8a0abddaff3b263d07abfaad7864361.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.7696357
+images/a0c117519521a6ad616c8168ce02d6f1.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.1993024
+images/7c7b0b5d1c1918326e4841d19a2881d2.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.297942
+images/c48de8bf47077f093c2edf2129e2f704.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.5422075
+images/866779e983f63646b02eacdd826d8d16.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__septoria_leaf_spot,0.7944983
+images/4cd8d386c5a30be14990e64dbfc38363.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.20857905
+images/48253604661d2812aa401d93eed9cabc.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.5266915
+images/db5cb463758b7758aed2e272178daa6a.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.49713656
+images/0170a826e5265c3c0c2aef3d46aea50f.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.5257559
+images/59809840f48a9ecd116852e244bd2728.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.25706542
+images/9be765f45247005d865e78456b882a24.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.24645281
+images/1cb17803f51d9070a273958f52708f7f.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.30563742
+images/ef01e64b72113a92c7db309f4d8aadd8.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.5601018
+images/14f8f4484b75ac476024d45e93d4dd03.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__septoria_leaf_spot,0.51032054
+images/11d672922e2d6771dd5ec4877e6cdabe.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.6059606
+images/f324159c961432247112682acfee1b5d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.24212365
+images/3923cc206ea04004295d54488b4c3d8b.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.29234815
+images/0c5b8831458e2b210a29f7474807ec08.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.28270665
+images/179a067260596c68c65ce9d8d7562336.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.16099021
+images/d82d46f50586f29a9dba94d5a7aa376d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__fusarium_wilt,0.14329362
+images/3e5034098820c7066aaa5da7ea7cb3ac.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.40584666
+images/4fc6a7545b6c69450feacdd7e2b113e4.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.22096342
+images/a288176b83bb4b9b0dbbea65f3fcc748.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.1719333
+images/a5f3e35961a21f8cadae10d3c7c743c4.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Apple__black_spot,0.19203371
+images/62806ba67d39e6a24f37f9874a557bf0.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.27341348
+images/d52a121130fdad8ff54f0acb83bba226.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Corn__fungal_leaf,0.28506678
+images/aa8dc27d9f6ffed3b9b3994e3312e381.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.43866017
+images/439c73983fed44be69b409a90f842816.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.8017852
+images/c23a204e0fd0d99cf4aa203477a0bc67.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__leaf_miner,0.37651524
+images/6fd52a9efb76f2e573ae7c40f4586c29.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__fusarium_wilt,0.19737092
+images/20457e036e3336bea6e58c4bc4b0d3a9.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.31733382
+images/3ac3b9a922e7060c87ad2a2a1a981faf.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.3452754
+images/8dca58ac180bb461e74b6bb51556ae04.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.6485888
+images/abd032a877b5899ded92b2b651a56d94.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.41695848
+images/1d98ce45d160304481da12724d363bcf.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.39698252
+images/3cda361821345fbd11728165f97ab57d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.38532776
+images/fb6052b2e3267da7e45a1d4d80f205f1.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.43145192
+images/c2be5f57b2db1d10a0d2590d28c79632.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.59327793
+images/31cf71c04bb572705d1fafd6c3be7a3e.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__late_blight,0.7753934
+images/03696a8b9540e87823cf6bba32b1be37.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.4107753
+images/194a67e9a51e789e5f6ce8de39f3ef5d.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__verticillium_wilt,0.14608863
+images/b740c73e39b68024b508afaad35de34a.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.4715256
+images/a48764e641cf133212568962f7730bb2.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__bacterial_spot,0.71043825
+images/6e2fc8dadc288d7cc18d3d690376ee39.jpg,plantdoc,Tomato leaf bacterial spot,Tomato__bacterial_spot,Tomato__spider_mites,0.3889341
+images/03c6180ad14e4c1107471567aa0d7c8e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__verticillium_wilt,0.3118044
+images/f77e54c2525119d7c950131273970de3.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.30031568
+images/eac496b99c4965b4cb1271c88e3d0796.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.31937915
+images/f157329c3e4db74f37d1e336021f11c1.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.34050643
+images/ff178d94a713917654cc7f418effa855.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.61360914
+images/a53793b57ac5be839d6e7855de36cdfb.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Apple__brown_spot,0.27990648
+images/2d9a4997bf687b408d7e4efc8055773d.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__leaf_mold,0.5548413
+images/1297af1094b8a057d489ae108c5f1980.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.165292
+images/7f8f6f238226098e4b007fec42da07a5.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.30718726
+images/30dc3b4dd8f81f7f55ca53e18bd337a4.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.654917
+images/24150aa99cc0d84647680ad990d0bbae.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.4143228
+images/60ed86831cb1f351ccb1cc82dadcceec.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.21133998
+images/e958ba22a3272743903083f35066e189.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.47946757
+images/af17d66a9b311f359a7a1d79ba2b9731.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.7627747
+images/f71e367a174d9f848949c1546c11d0f2.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.24035749
+images/05017aaddd7acc3be37b00450f31815b.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.40477005
+images/4f9ce949b194c882e314f99650f154ed.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.6808369
+images/22cbc5406b1bd134c4463a469bc1fee9.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.7805362
+images/963ebcdcae4db70ce980f321d7d1a30f.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.4121487
+images/adc798a6f1072bf61e53a33f5b1207ec.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.77070653
+images/d41dc6222c9517bef5c86070a971af0f.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.23741424
+images/0f6735b0408756aa9173c53fb7333455.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.3042789
+images/ed244bc3159623247c83449910325cf8.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.22630528
+images/b39b262d4df44b8e063764fd228fd2d4.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.6832329
+images/9f68685ef8b7fbc12e5e2ca4432f2997.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.42354146
+images/9c22ec322c03cc11de285455f65c2731.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.8650055
+images/d527d69b83a030ec964d77008f997348.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.28588143
+images/2ae4165c4a9c263c65e91c74d162704f.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.4997752
+images/afeb94cad087fdf6e16a6245f97311cf.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.5607712
+images/8d773410ba4061a691d25dd7a2aa546e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.6625906
+images/b875174e85282183d747de4e83b23aa5.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.39263278
+images/984aca130d51649c3f06e750e267c29d.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__verticillium_wilt,0.36180377
+images/a7714c526d891b3318486bcde1ad9b56.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.3370624
+images/b233d50ba7fa14f967fc7115cb9c27a7.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.3725697
+images/3be150b0269ef46b4d3c3d0d47355717.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.27355075
+images/90ae33308d3ede91b59f904c63978bfc.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.377162
+images/285045da2a107633776d2f95f86aae39.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.89389426
+images/a8022c7fdb8cc7642b5d8f105f576904.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.22998965
+images/4e2d05b2fcdbd18fffd82883964afba7.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Apple__black_spot,0.17703086
+images/ae1ca3b7fd5506a13d8e22c5223246d2.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.3120162
+images/2ae9679b51ad13d1c383c33db9085269.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.3259117
+images/77dbb29e94ee5af3340e025ef1b1c42f.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.7620007
+images/832fb5af6db9288953a1b30b582b1f47.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Apple__healthy,0.3839591
+images/ca851266c265ef3715c2f2c0b827266a.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.47363076
+images/1c1f20434f0f2300df02eddae7d9e85e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.37154067
+images/635102de2cc08d96f66210c5c9e15be7.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__septoria_leaf_spot,0.7002239
+images/9299b55ac1bc6c646b15e29673038cd7.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.16983408
+images/641b3bebf1971b7454ad5283787f7e61.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.1684812
+images/c37d8c71908fc74b02677427595d3ddb.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.6658487
+images/768aad2263555df148bd820be97e1125.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.62174624
+images/d2c45e81c5de5a2f731829ed491e8df5.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.6190424
+images/e41d721b1a95fdae688ea609798b5ca0.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.7602862
+images/d20d7c10836294d8bbeb60421176b231.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.13232568
+images/47449060a78a0c428ac8df0e7dc4db95.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.43998805
+images/115a861bd170ca620df7584c70cf1fea.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.57422256
+images/566b963f7695a83ebb1c0989fed15725.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.36659583
+images/4e5ed1465c44a5c63cb9912acdbfa66e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.8469961
+images/561af0000e8b4c238cc93e4370a04851.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__healthy,0.23850591
+images/28b77b1b803334f4a29a91a99209cefb.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.9542844
+images/2b5935ae5741589ff2ffcb05d23dd802.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.3709131
+images/ae16de397264ee3280140c2d41ff7522.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.7782891
+images/fbb8953b80ae398f952eeef93ba07b42.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.21437046
+images/d0635abc6353ff74a2426702cd30909e.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.25265983
+images/eef02b1252b15499dd3a2cf17aacc2c7.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__verticillium_wilt,0.65315706
+images/b6b3be2de3216e0fdb9e958d404b23ed.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__late_blight,0.4013195
+images/b82a0af16210697f06925663b9acd074.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.46160334
+images/06acafc92510e49d98bb1625eeea1215.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.7400534
+images/448c75fdfeb11f782f1b1d2dac33fd20.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__bacterial_spot,0.3026378
+images/ff4897a4603b2c324c1223f2bacedcbb.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.50565726
+images/c34f9490f9b02b98c52b4aa68ece0a67.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__early_blight,0.4067003
+images/f681e415dc0343e21ad1dc49bb4ca8f6.jpg,plantdoc,Tomato Early blight leaf,Tomato__early_blight,Tomato__spider_mites,0.32010972

@@ -1,0 +1,10 @@
+# Nothing Phone (3a), Snapdragon 7s Gen 3, 8 cores aarch64, 8 GB RAM; Termux + proot Debian; onnxruntime 1.32.0 CPU; 1x3x224x224; median / p90 of 100 runs; charger on
+model,size_MB,threads,median_ms,p90_ms
+fp16,21.3,1,283.4,285.0
+fp16,21.3,4,148.6,308.9
+fp32,41.8,1,177.2,177.7
+fp32,41.8,4,79.8,80.5
+int8_static,23.6,1,119.4,120.1
+int8_static,23.6,4,71.5,72.2
+w8,11.8,1,136.6,137.0
+w8,11.8,4,66.0,66.6

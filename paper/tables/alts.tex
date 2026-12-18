@@ -1,0 +1,12 @@
+\ours{} (factorized head, lesion pooling) & 45.4 & -- & -- & -- \\
+Per-crop heads, hard routing & 42.8 & $-2.54$ & 1/9 & 0.004 \\
+Flat head (no crop factor) & 44.0 & $-1.37^\dagger$ & 0/9 & $4\cdot10^{-4}$ \\
+Attention-MIL pooling \cite{ilse2018attention} & 45.9 & $+0.48$ & 5/9 & 0.37 \\
+Class-activation pooling & 44.6 & $-0.80$ & 3/9 & 0.07 \\
+U-Net field masks & 45.1 & $-0.33$ & 2/9 & 0.02 \\
+\ours{}-Minimal$^{\ddagger}$ & 44.5 & $-0.85$ & 4/9 & 0.17 \\
+Whole-plant field masks & 45.1 & $-0.30$ & 3/9 & 0.22 \\
+\midrule
+Swap rate $\rho=0.2$ / 0.6 (backbone) & 41.3 / 42.5 & $-0.54$ / $+0.61$ & 1/9 / 7/9 & 0.06 / 0.07 \\
+Lesion temperature $\tau=2.5$ / 10 & 45.7 / 43.9 & $+0.27$ / $-1.45$ & 5/9 / 1/9 & 0.21 / 0.035 \\
+Leaf-loss weight $\lambda=0.25$ / 1.0 & 45.6 / 45.3 & $+0.21$ / $-0.11$ & 8/9 / 4/9 & 0.07 / 0.50 \\

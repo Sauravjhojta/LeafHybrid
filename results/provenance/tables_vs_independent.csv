@@ -1,0 +1,451 @@
+table,cell,paper,recomputed,difference,match
+main,MobileViT-S params,5.0,4.95,-0.05,True
+main,MobileViT-S in-domain,74.6,74.5574,-0.0426,True
+main,MobileViT-S LODO,30.1,30.1493,0.0493,True
+main,MobileViT-S transfer,26.6,26.6318,0.0318,True
+main,MobileViT-S cross,27.8,27.8043,0.0043,True
+main,MobileViT-S delta,17.58,17.5814,0.0014,True
+main,MobileViT-S wins,9.0,9.0,0.0,True
+main,MobileViT-S p,0.00014,0.0001,0.0,True
+main,DeiT-Ti params,5.5,5.53,0.03,True
+main,DeiT-Ti in-domain,85.3,85.2867,-0.0133,True
+main,DeiT-Ti LODO,31.1,31.0561,-0.0439,True
+main,DeiT-Ti transfer,28.3,28.3012,0.0012,True
+main,DeiT-Ti cross,29.2,29.2195,0.0195,True
+main,DeiT-Ti delta,16.17,16.1662,-0.0038,True
+main,DeiT-Ti wins,9.0,9.0,0.0,True
+main,DeiT-Ti p,9.6e-06,0.0,-0.0,True
+main,DeiT-S params,21.7,21.67,-0.03,True
+main,DeiT-S in-domain,88.3,88.2573,-0.0427,True
+main,DeiT-S LODO,36.8,36.7864,-0.0136,True
+main,DeiT-S transfer,31.8,31.8396,0.0396,True
+main,DeiT-S cross,33.5,33.4885,-0.0115,True
+main,DeiT-S delta,11.9,11.8972,-0.0028,True
+main,DeiT-S wins,9.0,9.0,0.0,True
+main,DeiT-S p,0.00053,0.0005,0.0,True
+main,Swin-T params,27.5,27.53,0.03,True
+main,Swin-T in-domain,88.3,88.3163,0.0163,True
+main,Swin-T LODO,34.8,34.8365,0.0365,True
+main,Swin-T transfer,32.2,32.1592,-0.0408,True
+main,Swin-T cross,33.1,33.0517,-0.0483,True
+main,Swin-T delta,12.33,12.3341,0.0041,True
+main,Swin-T wins,9.0,9.0,0.0,True
+main,Swin-T p,0.00033,0.0003,0.0,True
+main,MaxViT-T params,30.4,30.41,0.01,True
+main,MaxViT-T in-domain,85.4,85.4474,0.0474,True
+main,MaxViT-T LODO,36.5,36.4952,-0.0048,True
+main,MaxViT-T transfer,29.2,29.1502,-0.0498,True
+main,MaxViT-T cross,31.6,31.5986,-0.0014,True
+main,MaxViT-T delta,13.79,13.7872,-0.0028,True
+main,MaxViT-T wins,9.0,9.0,0.0,True
+main,MaxViT-T p,2.7000000000000002e-05,0.0,0.0,True
+main,ViT-B/16 params,85.8,85.81,0.01,True
+main,ViT-B/16 in-domain,89.5,89.4751,-0.0249,True
+main,ViT-B/16 LODO,42.2,42.1799,-0.0201,True
+main,ViT-B/16 transfer,37.3,37.3218,0.0218,True
+main,ViT-B/16 cross,38.9,38.9412,0.0412,True
+main,ViT-B/16 delta,6.44,6.4445,0.0045,True
+main,ViT-B/16 wins,8.0,8.0,0.0,True
+main,ViT-B/16 p,0.005,0.0051,0.0001,True
+main,CLIP ViT-B/16 params,85.8,85.81,0.01,True
+main,CLIP ViT-B/16 in-domain,89.5,89.4646,-0.0354,True
+main,CLIP ViT-B/16 LODO,38.5,38.5134,0.0134,True
+main,CLIP ViT-B/16 transfer,35.9,35.9308,0.0308,True
+main,CLIP ViT-B/16 cross,36.8,36.7917,-0.0083,True
+main,CLIP ViT-B/16 delta,8.59,8.5941,0.0041,True
+main,CLIP ViT-B/16 wins,9.0,9.0,0.0,True
+main,CLIP ViT-B/16 p,0.00018,0.0002,-0.0,True
+main,BEiT-B/16 params,85.8,85.78,-0.02,True
+main,BEiT-B/16 in-domain,89.0,89.0285,0.0285,True
+main,BEiT-B/16 LODO,43.2,43.2213,0.0213,True
+main,BEiT-B/16 transfer,39.6,39.5896,-0.0104,True
+main,BEiT-B/16 cross,40.8,40.8002,0.0002,True
+main,BEiT-B/16 delta,4.59,4.5856,-0.0044,True
+main,BEiT-B/16 wins,7.0,7.0,0.0,True
+main,BEiT-B/16 p,0.021,0.0207,-0.0003,True
+main,Swin-B params,86.8,86.76,-0.04,True
+main,Swin-B in-domain,89.5,89.4968,-0.0032,True
+main,Swin-B LODO,43.0,43.0044,0.0044,True
+main,Swin-B transfer,39.2,39.1719,-0.0281,True
+main,Swin-B cross,40.4,40.4494,0.0494,True
+main,Swin-B delta,4.94,4.9363,-0.0037,True
+main,Swin-B wins,7.0,7.0,0.0,True
+main,Swin-B p,0.012,0.0124,0.0004,True
+main,DINOv2-B/14 params,85.7,85.74,0.04,True
+main,DINOv2-B/14 in-domain,88.8,88.8393,0.0393,True
+main,DINOv2-B/14 LODO,44.0,43.9586,-0.0414,True
+main,DINOv2-B/14 transfer,41.5,41.4997,-0.0003,True
+main,DINOv2-B/14 cross,42.3,42.3193,0.0193,True
+main,DINOv2-B/14 delta,3.07,3.0664,-0.0036,True
+main,DINOv2-B/14 wins,8.0,8.0,0.0,True
+main,DINOv2-B/14 p,0.112,0.1117,-0.0003,True
+main,TinyViT-11M params,10.6,10.56,-0.04,True
+main,TinyViT-11M in-domain,74.9,74.9039,0.0039,True
+main,TinyViT-11M LODO,37.5,37.503,0.003,True
+main,TinyViT-11M transfer,29.5,29.5265,0.0265,True
+main,TinyViT-11M cross,32.2,32.1853,-0.0147,True
+main,TinyViT-11M delta,13.2,13.2004,0.0004,True
+main,TinyViT-11M wins,9.0,9.0,0.0,True
+main,TinyViT-11M p,0.003,0.0028,-0.0002,True
+main,"DINOv2-B/14, frozen (linear probe) params",85.7,85.74,0.04,True
+main,"DINOv2-B/14, frozen (linear probe) in-domain",86.4,86.3688,-0.0312,True
+main,"DINOv2-B/14, frozen (linear probe) LODO",36.8,36.8005,0.0005,True
+main,"DINOv2-B/14, frozen (linear probe) transfer",34.4,34.3792,-0.0208,True
+main,"DINOv2-B/14, frozen (linear probe) cross",35.2,35.1863,-0.0137,True
+main,"DINOv2-B/14, frozen (linear probe) delta",10.2,10.1994,-0.0006,True
+main,"DINOv2-B/14, frozen (linear probe) wins",9.0,9.0,0.0,True
+main,"DINOv2-B/14, frozen (linear probe) p",7.8e-05,0.0001,-0.0,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) params",86.0,86.03,0.03,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) in-domain",89.2,89.2349,0.0349,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) LODO",44.0,43.9847,-0.0153,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) transfer",39.1,39.0503,-0.0497,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) cross",40.7,40.6951,-0.0049,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) delta",4.69,4.6906,0.0006,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) wins",8.0,8.0,0.0,True
+main,"DINOv2-B/14, LoRA ($r{=}8$) p",0.07,0.0697,-0.0003,True
+main,EfficientNet-B0 params,4.0,4.03,0.03,True
+main,EfficientNet-B0 in-domain,77.1,77.0568,-0.0432,True
+main,EfficientNet-B0 LODO,35.8,35.8339,0.0339,True
+main,EfficientNet-B0 transfer,29.7,29.7283,0.0283,True
+main,EfficientNet-B0 cross,31.8,31.7635,-0.0365,True
+main,EfficientNet-B0 delta,13.62,13.6222,0.0022,True
+main,EfficientNet-B0 wins,9.0,9.0,0.0,True
+main,EfficientNet-B0 p,0.00011000000000000002,0.0001,0.0,True
+main,ResNet-18 params,11.2,11.19,-0.01,True
+main,ResNet-18 in-domain,82.2,82.1605,-0.0395,True
+main,ResNet-18 LODO,35.8,35.8382,0.0382,True
+main,ResNet-18 transfer,32.0,32.0294,0.0294,True
+main,ResNet-18 cross,33.3,33.299,-0.001,True
+main,ResNet-18 delta,12.09,12.0868,-0.0032,True
+main,ResNet-18 wins,9.0,9.0,0.0,True
+main,ResNet-18 p,4.1e-05,0.0,-0.0,True
+main,EfficientFormerV2-S2 params,12.1,12.14,0.04,True
+main,EfficientFormerV2-S2 in-domain,83.1,83.0559,-0.0441,True
+main,EfficientFormerV2-S2 LODO,41.9,41.8868,-0.0132,True
+main,EfficientFormerV2-S2 transfer,36.8,36.7656,-0.0344,True
+main,EfficientFormerV2-S2 cross,38.5,38.4726,-0.0274,True
+main,EfficientFormerV2-S2 delta,6.91,6.9131,0.0031,True
+main,EfficientFormerV2-S2 wins,9.0,9.0,0.0,True
+main,EfficientFormerV2-S2 p,0.00012,0.0001,-0.0,True
+main,DeiT-S params,21.7,21.67,-0.03,True
+main,DeiT-S in-domain,86.1,86.086,-0.014,True
+main,DeiT-S LODO,44.5,44.5283,0.0283,True
+main,DeiT-S transfer,36.5,36.468,-0.032,True
+main,DeiT-S cross,39.2,39.1548,-0.0452,True
+main,DeiT-S delta,6.23,6.231,0.001,True
+main,DeiT-S wins,8.0,8.0,0.0,True
+main,DeiT-S p,0.001,0.0011,0.0001,True
+main,TinyViT-5M params,5.1,5.08,-0.02,True
+main,TinyViT-5M in-domain,80.3,80.2769,-0.0231,True
+main,TinyViT-5M LODO,42.7,42.7485,0.0485,True
+main,TinyViT-5M transfer,35.1,35.0728,-0.0272,True
+main,TinyViT-5M cross,37.6,37.6313,0.0313,True
+main,TinyViT-5M delta,7.75,7.7544,0.0044,True
+main,TinyViT-5M wins,9.0,9.0,0.0,True
+main,TinyViT-5M p,0.0009699999999999999,0.001,0.0,True
+main,TinyViT-11M (our backbone) params,10.6,10.56,-0.04,True
+main,TinyViT-11M (our backbone) in-domain,81.9,81.9013,0.0013,True
+main,TinyViT-11M (our backbone) LODO,44.9,44.9189,0.0189,True
+main,TinyViT-11M (our backbone) transfer,40.3,40.3396,0.0396,True
+main,TinyViT-11M (our backbone) cross,41.9,41.866,-0.034,True
+main,TinyViT-11M (our backbone) delta,3.52,3.5197,-0.0003,True
+main,TinyViT-11M (our backbone) wins,8.0,8.0,0.0,True
+main,TinyViT-11M (our backbone) p,0.01,0.0095,-0.0005,True
+main,Swin-B params,86.8,86.76,-0.04,True
+main,Swin-B in-domain,88.9,88.9388,0.0388,True
+main,Swin-B LODO,48.7,48.7006,0.0006,True
+main,Swin-B transfer,44.4,44.3545,-0.0455,True
+main,Swin-B cross,45.8,45.8032,0.0032,True
+main,Swin-B delta,-0.42,-0.4175,0.0025,True
+main,Swin-B wins,5.0,5.0,0.0,True
+main,Swin-B p,0.787,0.7868,-0.0002,True
+main,DINOv2-B/14 params,85.7,85.74,0.04,True
+main,DINOv2-B/14 in-domain,89.9,89.9149,0.0149,True
+main,DINOv2-B/14 LODO,49.4,49.3721,-0.0279,True
+main,DINOv2-B/14 transfer,44.1,44.0649,-0.0351,True
+main,DINOv2-B/14 cross,45.8,45.8339,0.0339,True
+main,DINOv2-B/14 delta,-0.45,-0.4482,0.0018,True
+main,DINOv2-B/14 wins,5.0,5.0,0.0,True
+main,DINOv2-B/14 p,0.814,0.8136,-0.0004,True
+main,\textbf{\ours{} (final)} params,10.8,10.81,0.01,True
+main,\textbf{\ours{} (final)} in-domain,84.2,84.1778,-0.0222,True
+main,\textbf{\ours{} (final)} LODO,48.6,48.5722,-0.0278,True
+main,\textbf{\ours{} (final)} transfer,43.8,43.7925,-0.0075,True
+main,\textbf{\ours{} (final)} cross,45.4,45.3857,-0.0143,True
+main,\ours{} without leaf head params,10.7,10.74,0.04,True
+main,\ours{} without leaf head in-domain,82.9,82.9224,0.0224,True
+main,\ours{} without leaf head LODO,47.9,47.9104,0.0104,True
+main,\ours{} without leaf head transfer,43.5,43.5379,0.0379,True
+main,\ours{} without leaf head cross,45.0,44.9954,-0.0046,True
+main,\ours{} without leaf head delta,0.39,0.3903,0.0003,True
+main,\ours{} without leaf head wins,6.0,6.0,0.0,True
+main,\ours{} without leaf head p,0.14,0.1397,-0.0003,True
+main,\ours{}-Minimal params,10.7,10.69,-0.01,True
+main,\ours{}-Minimal in-domain,85.8,85.7853,-0.0147,True
+main,\ours{}-Minimal LODO,48.2,48.2388,0.0388,True
+main,\ours{}-Minimal transfer,42.7,42.6825,-0.0175,True
+main,\ours{}-Minimal cross,44.5,44.5346,0.0346,True
+main,\ours{}-Minimal delta,0.85,0.8512,0.0012,True
+main,\ours{}-Minimal wins,5.0,5.0,0.0,True
+main,\ours{}-Minimal p,0.168,0.1685,0.0005,True
+recipe,Strong aug. + lab. background swap dLODO,1.43,1.4265,-0.0035,True
+recipe,Strong aug. + lab. background swap dTransfer,1.48,1.4755,-0.0045,True
+recipe,Strong aug. + lab. background swap dCross,1.46,1.4592,-0.0008,True
+recipe,Strong aug. + lab. background swap CI low,-0.8,-0.8118,-0.0118,True
+recipe,Strong aug. + lab. background swap CI high,3.7,3.7301,0.0301,True
+recipe,Strong aug. + lab. background swap wins,5.0,5.0,0.0,True
+recipe,Strong aug. + lab. background swap p,0.177,0.1767,-0.0003,True
+recipe,Strong aug. + lab. background swap dIn-domain,-2.9,-2.8699,0.0301,True
+recipe, + frozen BatchNorm statistics dLODO,4.68,4.6829,0.0029,True
+recipe, + frozen BatchNorm statistics dTransfer,6.03,6.0307,0.0007,True
+recipe, + frozen BatchNorm statistics dCross,5.58,5.5814,0.0014,True
+recipe, + frozen BatchNorm statistics CI low,0.3,0.3269,0.0269,True
+recipe, + frozen BatchNorm statistics CI high,10.8,10.8359,0.0359,True
+recipe, + frozen BatchNorm statistics wins,7.0,7.0,0.0,True
+recipe, + frozen BatchNorm statistics p,0.04,0.04,-0.0,True
+recipe, + frozen BatchNorm statistics dIn-domain,2.2,2.2496,0.0496,True
+recipe, + no stochastic depth dLODO,0.17,0.1679,-0.0021,True
+recipe, + no stochastic depth dTransfer,1.79,1.7892,-0.0008,True
+recipe, + no stochastic depth dCross,1.25,1.2488,-0.0012,True
+recipe, + no stochastic depth CI low,-1.5,-1.463,0.037,True
+recipe, + no stochastic depth CI high,4.0,3.9606,-0.0394,True
+recipe, + no stochastic depth wins,5.0,5.0,0.0,True
+recipe, + no stochastic depth p,0.319,0.3193,0.0003,True
+recipe, + no stochastic depth dIn-domain,7.7,7.7448,0.0448,True
+recipe, + field-photo background swap dLODO,1.14,1.1385,-0.0015,True
+recipe, + field-photo background swap dTransfer,1.52,1.5177,-0.0023,True
+recipe, + field-photo background swap dCross,1.39,1.3913,0.0013,True
+recipe, + field-photo background swap CI low,0.3,0.2643,-0.0357,True
+recipe, + field-photo background swap CI high,2.5,2.5183,0.0183,True
+recipe, + field-photo background swap wins,7.0,7.0,0.0,True
+recipe, + field-photo background swap p,0.022,0.0216,-0.0004,True
+recipe, + field-photo background swap dIn-domain,0.2,0.2408,0.0408,True
+recipe,Whole recipe vs. standard dLODO,7.42,7.4159,-0.0041,True
+recipe,Whole recipe vs. standard dTransfer,10.81,10.8131,0.0031,True
+recipe,Whole recipe vs. standard dCross,9.68,9.6807,0.0007,True
+recipe,Whole recipe vs. standard CI low,3.4,3.367,-0.033,True
+recipe,Whole recipe vs. standard CI high,16.0,15.9944,-0.0056,True
+recipe,Whole recipe vs. standard wins,9.0,9.0,0.0,True
+recipe,Whole recipe vs. standard p,0.008,0.0077,-0.0003,True
+recipe,Whole recipe vs. standard dIn-domain,7.4,7.3653,-0.0347,True
+recipe,Fine-tuning fixes only dLODO,2.78,2.7776,-0.0024,True
+recipe,Fine-tuning fixes only dTransfer,6.66,6.6554,-0.0046,True
+recipe,Fine-tuning fixes only dCross,5.36,5.3628,0.0028,True
+recipe,Fine-tuning fixes only CI low,-1.3,-1.2947,0.0053,True
+recipe,Fine-tuning fixes only CI high,12.0,12.0203,0.0203,True
+recipe,Fine-tuning fixes only wins,5.0,5.0,0.0,True
+recipe,Fine-tuning fixes only p,0.1,0.1003,0.0003,True
+recipe,Fine-tuning fixes only dIn-domain,9.1,9.1274,0.0274,True
+recipe, + strong augmentation dLODO,0.78,0.7818,0.0018,True
+recipe, + strong augmentation dTransfer,1.23,1.231,0.001,True
+recipe, + strong augmentation dCross,1.08,1.0812,0.0012,True
+recipe, + strong augmentation CI low,-0.6,-0.5526,0.0474,True
+recipe, + strong augmentation CI high,2.7,2.7151,0.0151,True
+recipe, + strong augmentation wins,7.0,7.0,0.0,True
+recipe, + strong augmentation p,0.166,0.1655,-0.0005,True
+recipe, + strong augmentation dIn-domain,-1.7,-1.722,-0.022,True
+recipe, + background swap (lab. + field) dLODO,3.86,3.8566,-0.0034,True
+recipe, + background swap (lab. + field) dTransfer,2.93,2.9267,-0.0033,True
+recipe, + background swap (lab. + field) dCross,3.24,3.2367,-0.0033,True
+recipe, + background swap (lab. + field) CI low,1.8,1.806,0.006,True
+recipe, + background swap (lab. + field) CI high,4.7,4.6673,-0.0327,True
+recipe, + background swap (lab. + field) wins,9.0,9.0,0.0,True
+recipe, + background swap (lab. + field) p,0.00081,0.0008,-0.0,True
+recipe, + background swap (lab. + field) dIn-domain,-0.0,-0.0401,-0.0401,True
+recipe,Strong augmentation alone dLODO,1.43,1.4317,0.0017,True
+recipe,Strong augmentation alone dTransfer,0.75,0.7489,-0.0011,True
+recipe,Strong augmentation alone dCross,0.98,0.9765,-0.0035,True
+recipe,Strong augmentation alone CI low,-2.1,-2.0886,0.0114,True
+recipe,Strong augmentation alone CI high,4.0,4.0416,0.0416,True
+recipe,Strong augmentation alone wins,5.0,5.0,0.0,True
+recipe,Strong augmentation alone p,0.484,0.4835,-0.0005,True
+recipe,Strong augmentation alone dIn-domain,-1.7,-1.7147,-0.0147,True
+recipe,Lab. background swap alone dLODO,1.88,1.88,0.0,True
+recipe,Lab. background swap alone dTransfer,0.91,0.907,-0.003,True
+recipe,Lab. background swap alone dCross,1.23,1.2313,0.0013,True
+recipe,Lab. background swap alone CI low,-0.0,-0.0378,-0.0378,True
+recipe,Lab. background swap alone CI high,2.5,2.5005,0.0005,True
+recipe,Lab. background swap alone wins,4.0,4.0,0.0,True
+recipe,Lab. background swap alone p,0.056,0.0557,-0.0003,True
+recipe,Lab. background swap alone dIn-domain,-0.2,-0.1642,0.0358,True
+recipe,Both together dLODO,4.44,4.4368,-0.0032,True
+recipe,Both together dTransfer,2.49,2.4941,0.0041,True
+recipe,Both together dCross,3.14,3.1417,0.0017,True
+recipe,Both together CI low,1.0,1.0063,0.0063,True
+recipe,Both together CI high,5.3,5.277,-0.023,True
+recipe,Both together wins,8.0,8.0,0.0,True
+recipe,Both together p,0.009,0.0095,0.0005,True
+recipe,Both together dIn-domain,-1.9,-1.9307,-0.0307,True
+recipe, + field-photo background swap dLODO,3.31,3.3051,-0.0049,True
+recipe, + field-photo background swap dTransfer,2.13,2.1344,0.0044,True
+recipe, + field-photo background swap dCross,2.52,2.5246,0.0046,True
+recipe, + field-photo background swap CI low,0.7,0.6622,-0.0378,True
+recipe, + field-photo background swap CI high,4.4,4.387,-0.013,True
+recipe, + field-photo background swap wins,7.0,7.0,0.0,True
+recipe, + field-photo background swap p,0.014,0.0141,0.0001,True
+recipe, + field-photo background swap dIn-domain,-0.2,-0.2407,-0.0407,True
+recipe,Whole recipe vs. standard dLODO,7.74,7.7419,0.0019,True
+recipe,Whole recipe vs. standard dTransfer,4.63,4.6285,-0.0015,True
+recipe,Whole recipe vs. standard dCross,5.67,5.6663,-0.0037,True
+recipe,Whole recipe vs. standard CI low,2.1,2.0939,-0.0061,True
+recipe,Whole recipe vs. standard CI high,9.2,9.2386,0.0386,True
+recipe,Whole recipe vs. standard wins,8.0,8.0,0.0,True
+recipe,Whole recipe vs. standard p,0.006,0.0064,0.0004,True
+recipe,Whole recipe vs. standard dIn-domain,-2.2,-2.1713,0.0287,True
+recipe,Equalized vs. plain swap rate dLODO,0.78,0.7763,-0.0037,True
+recipe,Equalized vs. plain swap rate dTransfer,0.11,0.1133,0.0033,True
+recipe,Equalized vs. plain swap rate dCross,0.33,0.3343,0.0043,True
+recipe,Equalized vs. plain swap rate CI low,-0.5,-0.5258,-0.0258,True
+recipe,Equalized vs. plain swap rate CI high,1.2,1.1944,-0.0056,True
+recipe,Equalized vs. plain swap rate wins,5.0,5.0,0.0,True
+recipe,Equalized vs. plain swap rate p,0.396,0.3963,0.0003,True
+recipe,Equalized vs. plain swap rate dIn-domain,0.2,0.1806,-0.0194,True
+ablation,Lesion blocks + two-scale leaf head dLODO,0.24,0.2441,0.0041,True
+ablation,Lesion blocks + two-scale leaf head dTransfer,-0.33,-0.3275,0.0025,True
+ablation,Lesion blocks + two-scale leaf head dCross,-0.14,-0.137,0.003,True
+ablation,Lesion blocks + two-scale leaf head CI low,-3.8,-3.7679,0.0321,True
+ablation,Lesion blocks + two-scale leaf head CI high,3.5,3.494,-0.006,True
+ablation,Lesion blocks + two-scale leaf head wins,4.0,4.0,0.0,True
+ablation,Lesion blocks + two-scale leaf head p,0.933,0.9328,-0.0002,True
+ablation,Lesion blocks + two-scale leaf head dIn-domain,3.2,3.1685,-0.0315,True
+ablation, + branch dropout dLODO,0.83,0.8263,-0.0037,True
+ablation, + branch dropout dTransfer,-0.03,-0.0268,0.0032,True
+ablation, + branch dropout dCross,0.26,0.2575,-0.0025,True
+ablation, + branch dropout CI low,-1.0,-0.9935,0.0065,True
+ablation, + branch dropout CI high,1.5,1.5086,0.0086,True
+ablation, + branch dropout wins,5.0,5.0,0.0,True
+ablation, + branch dropout p,0.648,0.6477,-0.0003,True
+ablation, + branch dropout dIn-domain,-0.3,-0.3217,-0.0217,True
+ablation, + MixStyle dLODO,0.48,0.4839,0.0039,True
+ablation, + MixStyle dTransfer,0.96,0.9601,0.0001,True
+ablation, + MixStyle dCross,0.8,0.8013,0.0013,True
+ablation, + MixStyle CI low,-0.3,-0.3094,-0.0094,True
+ablation, + MixStyle CI high,1.9,1.9121,0.0121,True
+ablation, + MixStyle wins,5.0,5.0,0.0,True
+ablation, + MixStyle p,0.135,0.1348,-0.0002,True
+ablation, + MixStyle dIn-domain,-1.9,-1.8691,0.0309,True
+ablation, + lesion-focused pooling dLODO,1.21,1.2075,-0.0025,True
+ablation, + lesion-focused pooling dTransfer,1.24,1.2354,-0.0046,True
+ablation, + lesion-focused pooling dCross,1.23,1.2261,-0.0039,True
+ablation, + lesion-focused pooling CI low,0.6,0.6421,0.0421,True
+ablation, + lesion-focused pooling CI high,1.8,1.8101,0.0101,True
+ablation, + lesion-focused pooling wins,9.0,9.0,0.0,True
+ablation, + lesion-focused pooling p,0.001,0.0013,0.0003,True
+ablation, + lesion-focused pooling dIn-domain,-0.6,-0.5872,0.0128,True
+ablation, + crop$rightarrow$disease head dLODO,0.89,0.8914,0.0014,True
+ablation, + crop$rightarrow$disease head dTransfer,1.61,1.6118,0.0018,True
+ablation, + crop$rightarrow$disease head dCross,1.37,1.3717,0.0017,True
+ablation, + crop$rightarrow$disease head CI low,0.8,0.8268,0.0268,True
+ablation, + crop$rightarrow$disease head CI high,1.9,1.9165,0.0165,True
+ablation, + crop$rightarrow$disease head wins,9.0,9.0,0.0,True
+ablation, + crop$rightarrow$disease head p,0.0004,0.0004,0.0,True
+ablation, + crop$rightarrow$disease head dIn-domain,1.5,1.518,0.018,True
+ablation,Lesion pooling (from final) dLODO,-1.05,-1.0505,-0.0005,True
+ablation,Lesion pooling (from final) dTransfer,-0.94,-0.9373,0.0027,True
+ablation,Lesion pooling (from final) dCross,-0.98,-0.9751,0.0049,True
+ablation,Lesion pooling (from final) CI low,-1.7,-1.6908,0.0092,True
+ablation,Lesion pooling (from final) CI high,-0.3,-0.2593,0.0407,True
+ablation,Lesion pooling (from final) wins,0.0,0.0,0.0,True
+ablation,Lesion pooling (from final) p,0.014,0.0138,-0.0002,True
+ablation,Lesion pooling (from final) dIn-domain,-0.6,-0.638,-0.038,True
+ablation,Crop head (from final) dLODO,-0.89,-0.8914,-0.0014,True
+ablation,Crop head (from final) dTransfer,-1.61,-1.6118,-0.0018,True
+ablation,Crop head (from final) dCross,-1.37,-1.3717,-0.0017,True
+ablation,Crop head (from final) CI low,-1.9,-1.9165,-0.0165,True
+ablation,Crop head (from final) CI high,-0.8,-0.8268,-0.0268,True
+ablation,Crop head (from final) wins,0.0,0.0,0.0,True
+ablation,Crop head (from final) p,0.0004,0.0004,0.0,True
+ablation,Crop head (from final) dIn-domain,-1.5,-1.518,-0.018,True
+ablation,Both heads (from final) dLODO,-2.1,-2.099,0.001,True
+ablation,Both heads (from final) dTransfer,-2.85,-2.8472,0.0028,True
+ablation,Both heads (from final) dCross,-2.6,-2.5978,0.0022,True
+ablation,Both heads (from final) CI low,-3.3,-3.2702,0.0298,True
+ablation,Both heads (from final) CI high,-1.9,-1.9254,-0.0254,True
+ablation,Both heads (from final) wins,0.0,0.0,0.0,True
+ablation,Both heads (from final) p,2e-05,0.0,-0.0,True
+ablation,Both heads (from final) dIn-domain,-0.9,-0.9308,-0.0308,True
+ablation,MixStyle (lesion model) dLODO,-0.48,-0.4795,0.0005,True
+ablation,MixStyle (lesion model) dTransfer,-0.25,-0.2523,-0.0023,True
+ablation,MixStyle (lesion model) dCross,-0.33,-0.328,0.002,True
+ablation,MixStyle (lesion model) CI low,-1.0,-1.0337,-0.0337,True
+ablation,MixStyle (lesion model) CI high,0.4,0.3777,-0.0223,True
+ablation,MixStyle (lesion model) wins,2.0,2.0,0.0,True
+ablation,MixStyle (lesion model) p,0.315,0.315,0.0,True
+ablation,MixStyle (lesion model) dIn-domain,2.8,2.806,0.006,True
+ablation,Lesion blocks (first version) dLODO,-0.16,-0.1642,-0.0042,True
+ablation,Lesion blocks (first version) dTransfer,0.1,0.095,-0.005,True
+ablation,Lesion blocks (first version) dCross,0.01,0.0086,-0.0014,True
+ablation,Lesion blocks (first version) CI low,-0.2,-0.2074,-0.0074,True
+ablation,Lesion blocks (first version) CI high,0.2,0.2247,0.0247,True
+ablation,Lesion blocks (first version) wins,3.0,3.0,0.0,True
+ablation,Lesion blocks (first version) p,0.929,0.9288,-0.0002,True
+ablation,Lesion blocks (first version) dIn-domain,0.0,0.039,0.039,True
+ablation,Leaf-aware head (first version) dLODO,-0.59,-0.5851,0.0049,True
+ablation,Leaf-aware head (first version) dTransfer,0.25,0.2479,-0.0021,True
+ablation,Leaf-aware head (first version) dCross,-0.03,-0.0298,0.0002,True
+ablation,Leaf-aware head (first version) CI low,-3.9,-3.8617,0.0383,True
+ablation,Leaf-aware head (first version) CI high,3.8,3.8022,0.0022,True
+ablation,Leaf-aware head (first version) wins,4.0,4.0,0.0,True
+ablation,Leaf-aware head (first version) p,0.986,0.9861,0.0001,True
+ablation,Leaf-aware head (first version) dIn-domain,-2.1,-2.0529,0.0471,True
+ablation,All proposed layers (from final) dLODO,-3.65,-3.6532,-0.0032,True
+ablation,All proposed layers (from final) dTransfer,-3.45,-3.453,-0.003,True
+ablation,All proposed layers (from final) dCross,-3.52,-3.5197,0.0003,True
+ablation,All proposed layers (from final) CI low,-5.9,-5.916,-0.016,True
+ablation,All proposed layers (from final) CI high,-1.1,-1.1234,-0.0234,True
+ablation,All proposed layers (from final) wins,1.0,1.0,0.0,True
+ablation,All proposed layers (from final) p,0.01,0.0095,-0.0005,True
+ablation,All proposed layers (from final) dIn-domain,-1.9,-1.9085,-0.0085,True
+alts,final cross,45.4,45.3857,-0.0143,True
+alts,LeafHybrid-11M-HILEAD cross,42.8,42.8433,0.0433,True
+alts,LeafHybrid-11M-HILEAD delta,-2.54,-2.5424,-0.0024,True
+alts,LeafHybrid-11M-HILEAD wins,1.0,1.0,0.0,True
+alts,LeafHybrid-11M-HILEAD p,0.004,0.0042,0.0002,True
+alts,LeafHybrid-11M-B-LESION cross,44.0,44.0141,0.0141,True
+alts,LeafHybrid-11M-B-LESION delta,-1.37,-1.3717,-0.0017,True
+alts,LeafHybrid-11M-B-LESION wins,0.0,0.0,0.0,True
+alts,LeafHybrid-11M-B-LESION p,0.0004,0.0004,0.0,True
+alts,LeafHybrid-11M-ABMIL cross,45.9,45.8626,-0.0374,True
+alts,LeafHybrid-11M-ABMIL delta,0.48,0.4769,-0.0031,True
+alts,LeafHybrid-11M-ABMIL wins,5.0,5.0,0.0,True
+alts,LeafHybrid-11M-ABMIL p,0.37,0.3673,-0.0027,True
+alts,LeafHybrid-11M-CAMPOOL cross,44.6,44.5876,-0.0124,True
+alts,LeafHybrid-11M-CAMPOOL delta,-0.8,-0.7981,0.0019,True
+alts,LeafHybrid-11M-CAMPOOL wins,3.0,3.0,0.0,True
+alts,LeafHybrid-11M-CAMPOOL p,0.07,0.0715,0.0015,True
+alts,LeafHybrid-11M-UNET cross,45.1,45.0549,-0.0451,True
+alts,LeafHybrid-11M-UNET delta,-0.33,-0.3308,-0.0008,True
+alts,LeafHybrid-11M-UNET wins,2.0,2.0,0.0,True
+alts,LeafHybrid-11M-UNET p,0.02,0.0163,-0.0037,True
+alts,LeafHybrid-11M-MINIMAL cross,44.5,44.5346,0.0346,True
+alts,LeafHybrid-11M-MINIMAL delta,-0.85,-0.8512,-0.0012,True
+alts,LeafHybrid-11M-MINIMAL wins,4.0,4.0,0.0,True
+alts,LeafHybrid-11M-MINIMAL p,0.17,0.1685,-0.0015,True
+alts,LeafHybrid-11M-PLANT cross,45.1,45.0895,-0.0105,True
+alts,LeafHybrid-11M-PLANT delta,-0.3,-0.2963,0.0037,True
+alts,LeafHybrid-11M-PLANT wins,3.0,3.0,0.0,True
+alts,LeafHybrid-11M-PLANT p,0.22,0.2195,-0.0005,True
+alts,TinyViT-11M-BGF-V3-RHO02 cross,41.3,41.3284,0.0284,True
+alts,TinyViT-11M-BGF-V3-RHO02 delta,-0.54,-0.5376,0.0024,True
+alts,TinyViT-11M-BGF-V3-RHO02 wins,1.0,1.0,0.0,True
+alts,TinyViT-11M-BGF-V3-RHO02 p,0.06,0.0554,-0.0046,True
+alts,TinyViT-11M-BGF-V3-RHO06 cross,42.5,42.481,-0.019,True
+alts,TinyViT-11M-BGF-V3-RHO06 delta,0.61,0.615,0.005,True
+alts,TinyViT-11M-BGF-V3-RHO06 wins,7.0,7.0,0.0,True
+alts,TinyViT-11M-BGF-V3-RHO06 p,0.07,0.0675,-0.0025,True
+alts,LeafHybrid-11M-TAU25 cross,45.7,45.6569,-0.0431,True
+alts,LeafHybrid-11M-TAU25 delta,0.27,0.2711,0.0011,True
+alts,LeafHybrid-11M-TAU25 wins,5.0,5.0,0.0,True
+alts,LeafHybrid-11M-TAU25 p,0.21,0.2099,-0.0001,True
+alts,LeafHybrid-11M-TAU10 cross,43.9,43.9404,0.0404,True
+alts,LeafHybrid-11M-TAU10 delta,-1.45,-1.4453,0.0047,True
+alts,LeafHybrid-11M-TAU10 wins,1.0,1.0,0.0,True
+alts,LeafHybrid-11M-TAU10 p,0.035,0.0345,-0.0005,True
+alts,LeafHybrid-11M-LAM025 cross,45.6,45.5948,-0.0052,True
+alts,LeafHybrid-11M-LAM025 delta,0.21,0.2091,-0.0009,True
+alts,LeafHybrid-11M-LAM025 wins,8.0,8.0,0.0,True
+alts,LeafHybrid-11M-LAM025 p,0.07,0.0703,0.0003,True
+alts,LeafHybrid-11M-LAM1 cross,45.3,45.2802,-0.0198,True
+alts,LeafHybrid-11M-LAM1 delta,-0.11,-0.1055,0.0045,True
+alts,LeafHybrid-11M-LAM1 wins,4.0,4.0,0.0,True
+alts,LeafHybrid-11M-LAM1 p,0.5,0.5023,0.0023,True

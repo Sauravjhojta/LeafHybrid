@@ -1,0 +1,10 @@
+split_column,test_before,test_after,returned_to_test,newly_excluded,excluded_leakage_after
+split_lodo_plantdoc,1332,1339,7,0,9
+split_lodo_plantcity,3105,3117,12,0,19
+split_lodo_plantvillage,21392,22264,872,0,111
+split_xfer_plantvillage_to_plantcity,3105,3119,14,0,17
+split_xfer_plantvillage_to_plantdoc,1332,1340,8,0,8
+split_xfer_plantcity_to_plantvillage,19057,19059,2,0,16
+split_xfer_plantcity_to_plantdoc,813,814,1,0,1
+split_xfer_plantdoc_to_plantvillage,18632,19503,871,0,95
+split_xfer_plantdoc_to_plantcity,2876,2880,4,0,2

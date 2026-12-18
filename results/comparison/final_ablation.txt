@@ -1,0 +1,15 @@
+final model LeafHybrid-11M-B-LESCROP: cross-dataset macro-F1 45.39, in-domain 84.18
+                                       component                         model  runs  cross_without  delta  ci_lo  ci_hi  splits_part_helps  n_splits       p  p_wilcoxon  delta_indomain  params_M               verdict
+                     Lesion blocks (56² and 28²)         LeafHybrid-11M-F-NOMS    30          45.46   0.08  -0.41   0.57                  3         9 0.71923      0.8203           -0.20     10.76 no significant effect
+Leaf scorers / leaf-weighted pooling (leaf head) LeafHybrid-11M-NOLEAF-LESCROP    30          45.00  -0.39  -0.94   0.16                  6         9 0.13969      0.2500           -1.26     10.74 no significant effect
+    Leaf-mask supervision of the scorers (λ = 0)         LeafHybrid-11M-F-LAM0    30          45.25  -0.13  -0.85   0.59                  4         9 0.68715      0.8203           -0.13     10.81 no significant effect
+                                        MixStyle        LeafHybrid-11M-F-NOMIX    30          44.47  -0.91  -1.62  -0.21                  6         9 0.01707      0.0547            2.02     10.81  significant (p<0.05)
+              Branch dropout of the 14×14 branch         LeafHybrid-11M-F-NOFD    30          45.77   0.38  -0.92   1.69                  3         9 0.51734      0.3594            0.82     10.81 no significant effect
+        Lesion-focused pooling (→ leaf-weighted)         LeafHybrid-11M-B-CROP    30          44.41  -0.98  -1.69  -0.26                  9         9 0.01377      0.0039           -0.64     10.79  significant (p<0.05)
+           Crop→disease head (→ flat classifier)       LeafHybrid-11M-B-LESION    30          44.01  -1.37  -1.92  -0.83                  9         9 0.00040      0.0039           -1.52     10.81           established
+    All proposed layers (→ TinyViT-11M + recipe)            TinyViT-11M-BGF-V3    36          41.87  -3.52  -5.92  -1.12                  8         9 0.00954      0.0117           -2.28     10.56  significant (p<0.05)
+written results/comparison/final_ablation.csv
+NOMS runs: 30
+NOFD runs: 30
+NOMIX runs: 30
+LAM0 runs: 30

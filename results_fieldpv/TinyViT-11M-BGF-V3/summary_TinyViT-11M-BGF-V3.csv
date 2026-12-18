@@ -1,0 +1,1 @@
+split_column,train -> test,classes,seeds,accuracy,macro-F1,balanced acc,min / run

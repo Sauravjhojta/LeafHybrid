@@ -1,0 +1,314 @@
+table,cell,paper,recomputed,difference,match
+plantwild,Swin-B-BGF-V3 mean (n=9),52.1,52.0828,-0.0172,True
+plantwild,Swin-B-BGF-V3 split_lodo_plantvillage,59.4,59.3615,-0.0385,True
+plantwild,Swin-B-BGF-V3 split_lodo_plantcity,55.3,55.2715,-0.0285,True
+plantwild,Swin-B-BGF-V3 split_lodo_plantdoc,41.6,41.6155,0.0155,True
+plantwild,Swin-B-BGF-V3 final minus model,-5.31,-5.308,0.002,True
+plantwild,Swin-B-BGF-V3 held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,DINOv2-B-BGF-V3 mean (n=9),52.0,51.979,-0.021,True
+plantwild,DINOv2-B-BGF-V3 split_lodo_plantvillage,59.7,59.6501,-0.0499,True
+plantwild,DINOv2-B-BGF-V3 split_lodo_plantcity,57.7,57.7399,0.0399,True
+plantwild,DINOv2-B-BGF-V3 split_lodo_plantdoc,38.5,38.547,0.047,True
+plantwild,DINOv2-B-BGF-V3 final minus model,-5.2,-5.2042,-0.0042,True
+plantwild,DINOv2-B-BGF-V3 held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,Swin-B mean (n=9),50.6,50.5792,-0.0208,True
+plantwild,Swin-B split_lodo_plantvillage,57.6,57.5981,-0.0019,True
+plantwild,Swin-B split_lodo_plantcity,54.7,54.7093,0.0093,True
+plantwild,Swin-B split_lodo_plantdoc,39.4,39.43,0.03,True
+plantwild,Swin-B final minus model,-3.8,-3.8044,-0.0044,True
+plantwild,Swin-B held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,DINOv2-ViT-B14 mean (n=9),49.4,49.4472,0.0472,True
+plantwild,DINOv2-ViT-B14 split_lodo_plantvillage,56.9,56.95,0.05,True
+plantwild,DINOv2-ViT-B14 split_lodo_plantcity,53.9,53.8996,-0.0004,True
+plantwild,DINOv2-ViT-B14 split_lodo_plantdoc,37.5,37.4921,-0.0079,True
+plantwild,DINOv2-ViT-B14 final minus model,-2.67,-2.6724,-0.0024,True
+plantwild,DINOv2-ViT-B14 held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,DINOv2-B-LORA mean (n=9),49.4,49.4218,0.0218,True
+plantwild,DINOv2-B-LORA split_lodo_plantvillage,56.2,56.2199,0.0199,True
+plantwild,DINOv2-B-LORA split_lodo_plantcity,54.1,54.1403,0.0403,True
+plantwild,DINOv2-B-LORA split_lodo_plantdoc,37.9,37.9052,0.0052,True
+plantwild,DINOv2-B-LORA final minus model,-2.65,-2.647,0.003,True
+plantwild,DINOv2-B-LORA held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,BEiT-B mean (n=9),49.3,49.2875,-0.0125,True
+plantwild,BEiT-B split_lodo_plantvillage,57.5,57.5312,0.0312,True
+plantwild,BEiT-B split_lodo_plantcity,53.8,53.7602,-0.0398,True
+plantwild,BEiT-B split_lodo_plantdoc,36.6,36.5712,-0.0288,True
+plantwild,BEiT-B final minus model,-2.51,-2.5128,-0.0028,True
+plantwild,BEiT-B held-out datasets where final better,1.0,1.0,0.0,True
+plantwild,ViT-B16 mean (n=9),48.1,48.1158,0.0158,True
+plantwild,ViT-B16 split_lodo_plantvillage,54.3,54.3035,0.0035,True
+plantwild,ViT-B16 split_lodo_plantcity,53.3,53.28,-0.02,True
+plantwild,ViT-B16 split_lodo_plantdoc,36.8,36.7641,-0.0359,True
+plantwild,ViT-B16 final minus model,-1.34,-1.3411,-0.0011,True
+plantwild,ViT-B16 held-out datasets where final better,1.0,1.0,0.0,True
+plantwild,CLIP-ViT-B16 mean (n=9),46.7,46.651,-0.049,True
+plantwild,CLIP-ViT-B16 split_lodo_plantvillage,55.1,55.1286,0.0286,True
+plantwild,CLIP-ViT-B16 split_lodo_plantcity,52.1,52.0501,-0.0499,True
+plantwild,CLIP-ViT-B16 split_lodo_plantdoc,32.8,32.7743,-0.0257,True
+plantwild,CLIP-ViT-B16 final minus model,0.12,0.1238,0.0038,True
+plantwild,CLIP-ViT-B16 held-out datasets where final better,1.0,1.0,0.0,True
+plantwild,DINOv2-B-PROBE mean (n=9),42.7,42.7438,0.0438,True
+plantwild,DINOv2-B-PROBE split_lodo_plantvillage,51.5,51.468,-0.032,True
+plantwild,DINOv2-B-PROBE split_lodo_plantcity,46.0,46.0398,0.0398,True
+plantwild,DINOv2-B-PROBE split_lodo_plantdoc,30.7,30.7236,0.0236,True
+plantwild,DINOv2-B-PROBE final minus model,4.03,4.031,0.001,True
+plantwild,DINOv2-B-PROBE held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,DeiT-S mean (n=9),41.5,41.4581,-0.0419,True
+plantwild,DeiT-S split_lodo_plantvillage,49.9,49.8527,-0.0473,True
+plantwild,DeiT-S split_lodo_plantcity,47.4,47.4246,0.0246,True
+plantwild,DeiT-S split_lodo_plantdoc,27.1,27.0971,-0.0029,True
+plantwild,DeiT-S final minus model,5.32,5.3166,-0.0034,True
+plantwild,DeiT-S held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,TinyViT-11M mean (n=9),38.4,38.4157,0.0157,True
+plantwild,TinyViT-11M split_lodo_plantvillage,38.9,38.9021,0.0021,True
+plantwild,TinyViT-11M split_lodo_plantcity,43.1,43.0998,-0.0002,True
+plantwild,TinyViT-11M split_lodo_plantdoc,33.2,33.2452,0.0452,True
+plantwild,TinyViT-11M final minus model,8.36,8.3591,-0.0009,True
+plantwild,TinyViT-11M held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,DeiT-S-BGF-V3 mean (n=9),44.0,44.0167,0.0167,True
+plantwild,DeiT-S-BGF-V3 split_lodo_plantvillage,50.5,50.5294,0.0294,True
+plantwild,DeiT-S-BGF-V3 split_lodo_plantcity,49.2,49.2107,0.0107,True
+plantwild,DeiT-S-BGF-V3 split_lodo_plantdoc,32.3,32.3099,0.0099,True
+plantwild,DeiT-S-BGF-V3 final minus model,2.76,2.7581,-0.0019,True
+plantwild,DeiT-S-BGF-V3 held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,TinyViT-11M-BGF-V3 mean (n=9),48.5,48.4837,-0.0163,True
+plantwild,TinyViT-11M-BGF-V3 split_lodo_plantvillage,53.9,53.9247,0.0247,True
+plantwild,TinyViT-11M-BGF-V3 split_lodo_plantcity,51.6,51.6169,0.0169,True
+plantwild,TinyViT-11M-BGF-V3 split_lodo_plantdoc,39.9,39.9095,0.0095,True
+plantwild,TinyViT-11M-BGF-V3 final minus model,-1.71,-1.7089,0.0011,True
+plantwild,TinyViT-11M-BGF-V3 held-out datasets where final better,0.0,0.0,0.0,True
+plantwild,LeafHybrid-11M-noLeaf mean (n=9),48.4,48.414,0.014,True
+plantwild,LeafHybrid-11M-noLeaf split_lodo_plantvillage,53.7,53.6964,-0.0036,True
+plantwild,LeafHybrid-11M-noLeaf split_lodo_plantcity,51.6,51.5892,-0.0108,True
+plantwild,LeafHybrid-11M-noLeaf split_lodo_plantdoc,40.0,39.9565,-0.0435,True
+plantwild,LeafHybrid-11M-noLeaf final minus model,-1.64,-1.6393,0.0007,True
+plantwild,LeafHybrid-11M-noLeaf held-out datasets where final better,1.0,1.0,0.0,True
+plantwild,LeafHybrid-11M-noMS mean (n=9),45.3,45.2818,-0.0182,True
+plantwild,LeafHybrid-11M-noMS split_lodo_plantvillage,51.6,51.5818,-0.0182,True
+plantwild,LeafHybrid-11M-noMS split_lodo_plantcity,49.3,49.2599,-0.0401,True
+plantwild,LeafHybrid-11M-noMS split_lodo_plantdoc,35.0,35.0038,0.0038,True
+plantwild,LeafHybrid-11M-noMS final minus model,1.49,1.493,0.003,True
+plantwild,LeafHybrid-11M-noMS held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,LeafHybrid-11M mean (n=9),45.2,45.2483,0.0483,True
+plantwild,LeafHybrid-11M split_lodo_plantvillage,51.5,51.4984,-0.0016,True
+plantwild,LeafHybrid-11M split_lodo_plantcity,49.2,49.2488,0.0488,True
+plantwild,LeafHybrid-11M split_lodo_plantdoc,35.0,34.9976,-0.0024,True
+plantwild,LeafHybrid-11M final minus model,1.53,1.5265,-0.0035,True
+plantwild,LeafHybrid-11M held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,LeafHybrid-11M-B-LESION mean (n=9),46.2,46.2061,0.0061,True
+plantwild,LeafHybrid-11M-B-LESION split_lodo_plantvillage,53.0,52.9762,-0.0238,True
+plantwild,LeafHybrid-11M-B-LESION split_lodo_plantcity,49.4,49.3883,-0.0117,True
+plantwild,LeafHybrid-11M-B-LESION split_lodo_plantdoc,36.3,36.2536,-0.0464,True
+plantwild,LeafHybrid-11M-B-LESION final minus model,0.57,0.5687,-0.0013,True
+plantwild,LeafHybrid-11M-B-LESION held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,LeafHybrid-11M-B-CROP mean (n=9),45.1,45.1417,0.0417,True
+plantwild,LeafHybrid-11M-B-CROP split_lodo_plantvillage,51.4,51.4416,0.0416,True
+plantwild,LeafHybrid-11M-B-CROP split_lodo_plantcity,47.9,47.9076,0.0076,True
+plantwild,LeafHybrid-11M-B-CROP split_lodo_plantdoc,36.1,36.0758,-0.0242,True
+plantwild,LeafHybrid-11M-B-CROP final minus model,1.63,1.6331,0.0031,True
+plantwild,LeafHybrid-11M-B-CROP held-out datasets where final better,3.0,3.0,0.0,True
+plantwild,LeafHybrid-11M-B-LESCROP mean (n=9),46.8,46.7748,-0.0252,True
+plantwild,LeafHybrid-11M-B-LESCROP split_lodo_plantvillage,53.9,53.857,-0.043,True
+plantwild,LeafHybrid-11M-B-LESCROP split_lodo_plantcity,49.5,49.5045,0.0045,True
+plantwild,LeafHybrid-11M-B-LESCROP split_lodo_plantdoc,37.0,36.9628,-0.0372,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP mean (n=9),46.8,46.8492,0.0492,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP split_lodo_plantvillage,55.1,55.0878,-0.0122,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP split_lodo_plantcity,48.8,48.7727,-0.0273,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP split_lodo_plantdoc,36.7,36.6872,-0.0128,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP final minus model,-0.07,-0.0745,-0.0045,True
+plantwild,LeafHybrid-11M-NOLEAF-LESCROP held-out datasets where final better,2.0,2.0,0.0,True
+plantwild,LeafHybrid-11M-MINIMAL mean (n=9),48.7,48.7475,0.0475,True
+plantwild,LeafHybrid-11M-MINIMAL split_lodo_plantvillage,57.0,57.0175,0.0175,True
+plantwild,LeafHybrid-11M-MINIMAL split_lodo_plantcity,52.8,52.8242,0.0242,True
+plantwild,LeafHybrid-11M-MINIMAL split_lodo_plantdoc,36.4,36.4008,0.0008,True
+plantwild,LeafHybrid-11M-MINIMAL final minus model,-1.97,-1.9727,-0.0027,True
+plantwild,LeafHybrid-11M-MINIMAL held-out datasets where final better,1.0,1.0,0.0,True
+plantwild,LeafHybrid-11M-KD-DINO mean (n=9),46.8,46.7927,-0.0073,True
+plantwild,LeafHybrid-11M-KD-DINO split_lodo_plantvillage,53.9,53.8516,-0.0484,True
+plantwild,LeafHybrid-11M-KD-DINO split_lodo_plantcity,49.4,49.3761,-0.0239,True
+plantwild,LeafHybrid-11M-KD-DINO split_lodo_plantdoc,37.2,37.1504,-0.0496,True
+plantwild,LeafHybrid-11M-KD-DINO final minus model,-0.02,-0.0179,0.0021,True
+plantwild,LeafHybrid-11M-KD-DINO held-out datasets where final better,2.0,2.0,0.0,True
+plantwild,LeafHybrid-11M-PLANT mean (n=9),46.7,46.6784,-0.0216,True
+plantwild,LeafHybrid-11M-PLANT split_lodo_plantvillage,54.2,54.1934,-0.0066,True
+plantwild,LeafHybrid-11M-PLANT split_lodo_plantcity,49.5,49.5217,0.0217,True
+plantwild,LeafHybrid-11M-PLANT split_lodo_plantdoc,36.3,36.3201,0.0201,True
+plantwild,LeafHybrid-11M-PLANT final minus model,0.1,0.0964,-0.0036,True
+plantwild,LeafHybrid-11M-PLANT held-out datasets where final better,1.0,1.0,0.0,True
+fieldpv,TinyViT-11M-BGF-V3 params,10.6,10.57,-0.03,True
+fieldpv,TinyViT-11M-BGF-V3 runs,3.0,3.0,0.0,True
+fieldpv,TinyViT-11M-BGF-V3 accuracy mean,70.5,70.5263,0.0263,True
+fieldpv,TinyViT-11M-BGF-V3 accuracy sd,0.5,0.5209,0.0209,True
+fieldpv,TinyViT-11M-BGF-V3 macro-F1,61.9,61.876,-0.024,True
+fieldpv,LeafHybrid-11M-B-LESCROP params,10.8,10.82,0.02,True
+fieldpv,LeafHybrid-11M-B-LESCROP runs,3.0,3.0,0.0,True
+fieldpv,LeafHybrid-11M-B-LESCROP accuracy mean,72.1,72.1303,0.0303,True
+fieldpv,LeafHybrid-11M-B-LESCROP accuracy sd,0.9,0.8551,-0.0449,True
+fieldpv,LeafHybrid-11M-B-LESCROP macro-F1,64.4,64.441,0.041,True
+trust,TinyViT-11M ECE cross,0.13,0.1304,0.0004,True
+trust,TinyViT-11M ECE in-domain,0.287,0.2867,-0.0003,True
+trust,TinyViT-11M ECE in-domain after temperature,0.048,0.0479,-0.0001,True
+trust,TinyViT-11M risk,59.0,58.7914,-0.2086,True
+trust,TinyViT-11M clean,37.5,37.4682,-0.0318,True
+trust,TinyViT-11M cor,26.6,26.6403,0.0403,True
+trust,TinyViT-11M strong,20.3,20.3124,0.0124,True
+trust,TinyViT-11M kept,71.0,71.1011,0.1011,True
+trust,TinyViT-11M GMACs,2.02,2.016,-0.004,True
+trust,TinyViT-11M CPU ms,24.0,24.4,0.4,True
+trust,TinyViT-11M GPU img/s,1758.0,1758.466,0.466,True
+trust,TinyViT-11M-BGF-V3 ECE cross,0.096,0.0961,0.0001,True
+trust,TinyViT-11M-BGF-V3 ECE in-domain,0.236,0.236,0.0,True
+trust,TinyViT-11M-BGF-V3 ECE in-domain after temperature,0.046,0.0459,-0.0001,True
+trust,TinyViT-11M-BGF-V3 risk,45.0,45.3474,0.3474,True
+trust,TinyViT-11M-BGF-V3 clean,43.9,43.8589,-0.0411,True
+trust,TinyViT-11M-BGF-V3 cor,41.5,41.5238,0.0238,True
+trust,TinyViT-11M-BGF-V3 strong,39.2,39.227,0.027,True
+trust,TinyViT-11M-BGF-V3 kept,95.0,94.6759,-0.3241,True
+trust,TinyViT-11M-BGF-V3 GMACs,2.02,2.016,-0.004,True
+trust,TinyViT-11M-BGF-V3 CPU ms,24.0,24.4,0.4,True
+trust,TinyViT-11M-BGF-V3 GPU img/s,1758.0,1758.466,0.466,True
+trust,LeafHybrid-11M ECE cross,0.096,0.0958,-0.0002,True
+trust,LeafHybrid-11M ECE in-domain,0.166,0.1663,0.0003,True
+trust,LeafHybrid-11M ECE in-domain after temperature,0.037,0.0367,-0.0003,True
+trust,LeafHybrid-11M risk,48.0,48.4608,0.4608,True
+trust,LeafHybrid-11M clean,44.7,44.6568,-0.0432,True
+trust,LeafHybrid-11M cor,41.1,41.146,0.046,True
+trust,LeafHybrid-11M strong,38.5,38.536,0.036,True
+trust,LeafHybrid-11M kept,92.0,92.1383,0.1383,True
+trust,LeafHybrid-11M GMACs,2.08,2.083,0.003,True
+trust,LeafHybrid-11M CPU ms,29.0,29.179,0.179,True
+trust,LeafHybrid-11M GPU img/s,1283.0,1283.265,0.265,True
+trust,DINOv2-ViT-B14 ECE cross,0.128,0.1279,-0.0001,True
+trust,DINOv2-ViT-B14 ECE in-domain,0.109,0.1093,0.0003,True
+trust,DINOv2-ViT-B14 ECE in-domain after temperature,0.037,0.0367,-0.0003,True
+trust,DINOv2-ViT-B14 risk,44.0,44.498,0.498,True
+trust,DINOv2-ViT-B14 clean,43.5,43.4846,-0.0154,True
+trust,DINOv2-ViT-B14 cor,38.9,38.854,-0.046,True
+trust,DINOv2-ViT-B14 strong,34.6,34.566,-0.034,True
+trust,DINOv2-ViT-B14 kept,89.0,89.3511,0.3511,True
+trust,DINOv2-ViT-B14 GMACs,21.94,21.944,0.004,True
+trust,DINOv2-ViT-B14 CPU ms,118.0,117.821,-0.179,True
+trust,DINOv2-ViT-B14 GPU img/s,668.0,667.846,-0.154,True
+trust,LeafHybrid-11M-B-LESCROP ECE cross,0.091,0.0914,0.0004,True
+trust,LeafHybrid-11M-B-LESCROP ECE in-domain,0.161,0.1608,-0.0002,True
+trust,LeafHybrid-11M-B-LESCROP ECE in-domain after temperature,0.029,0.0291,0.0001,True
+trust,LeafHybrid-11M-B-LESCROP risk,42.0,41.5585,-0.4415,True
+trust,LeafHybrid-11M-B-LESCROP clean,47.9,47.9345,0.0345,True
+trust,LeafHybrid-11M-B-LESCROP cor,45.6,45.6162,0.0162,True
+trust,LeafHybrid-11M-B-LESCROP strong,42.8,42.8354,0.0354,True
+trust,LeafHybrid-11M-B-LESCROP kept,95.0,95.1635,0.1635,True
+trust,LeafHybrid-11M-B-LESCROP GMACs,2.09,2.086,-0.004,True
+trust,LeafHybrid-11M-B-LESCROP CPU ms,30.0,29.727,-0.273,True
+trust,LeafHybrid-11M-B-LESCROP GPU img/s,1216.0,1216.177,0.177,True
+trust4,TinyViT-11M-BGF-V3 params,10.6,10.56,-0.04,True
+trust4,TinyViT-11M-BGF-V3 ECE cross,0.096,0.0961,0.0001,True
+trust4,TinyViT-11M-BGF-V3 ECE in-domain,0.236,0.236,0.0,True
+trust4,TinyViT-11M-BGF-V3 ECE in-domain after temperature,0.046,0.0459,-0.0001,True
+trust4,TinyViT-11M-BGF-V3 risk,45.0,45.3474,0.3474,True
+trust4,TinyViT-11M-BGF-V3 clean,43.9,43.8589,-0.0411,True
+trust4,TinyViT-11M-BGF-V3 cor,41.5,41.5238,0.0238,True
+trust4,TinyViT-11M-BGF-V3 strong,39.2,39.227,0.027,True
+trust4,TinyViT-11M-BGF-V3 kept,95.0,94.6759,-0.3241,True
+trust4,LeafHybrid-11M-B-LESCROP params,10.8,10.81,0.01,True
+trust4,LeafHybrid-11M-B-LESCROP ECE cross,0.091,0.0914,0.0004,True
+trust4,LeafHybrid-11M-B-LESCROP ECE in-domain,0.161,0.1608,-0.0002,True
+trust4,LeafHybrid-11M-B-LESCROP ECE in-domain after temperature,0.029,0.0291,0.0001,True
+trust4,LeafHybrid-11M-B-LESCROP risk,42.0,41.5585,-0.4415,True
+trust4,LeafHybrid-11M-B-LESCROP clean,47.9,47.9345,0.0345,True
+trust4,LeafHybrid-11M-B-LESCROP cor,45.6,45.6162,0.0162,True
+trust4,LeafHybrid-11M-B-LESCROP strong,42.8,42.8354,0.0354,True
+trust4,LeafHybrid-11M-B-LESCROP kept,95.0,95.1635,0.1635,True
+trust4,DINOv2-B-BGF-V3 params,85.7,85.74,0.04,True
+trust4,DINOv2-B-BGF-V3 ECE cross,0.125,0.1246,-0.0004,True
+trust4,DINOv2-B-BGF-V3 ECE in-domain,0.108,0.1077,-0.0003,True
+trust4,DINOv2-B-BGF-V3 ECE in-domain after temperature,0.05,0.0501,0.0001,True
+trust4,DINOv2-B-BGF-V3 risk,41.0,41.1233,0.1233,True
+trust4,DINOv2-B-BGF-V3 clean,48.8,48.7872,-0.0128,True
+trust4,DINOv2-B-BGF-V3 cor,46.0,46.0308,0.0308,True
+trust4,DINOv2-B-BGF-V3 strong,43.4,43.4418,0.0418,True
+trust4,DINOv2-B-BGF-V3 kept,94.0,94.3502,0.3502,True
+trust4,Swin-B-BGF-V3 params,86.8,86.76,-0.04,True
+trust4,Swin-B-BGF-V3 ECE cross,0.129,0.1285,-0.0005,True
+trust4,Swin-B-BGF-V3 ECE in-domain,0.114,0.1145,0.0005,True
+trust4,Swin-B-BGF-V3 ECE in-domain after temperature,0.036,0.0357,-0.0003,True
+trust4,Swin-B-BGF-V3 risk,43.0,42.5913,-0.4087,True
+trust4,Swin-B-BGF-V3 clean,48.6,48.5517,-0.0483,True
+trust4,Swin-B-BGF-V3 cor,45.8,45.8108,0.0108,True
+trust4,Swin-B-BGF-V3 strong,43.6,43.5732,-0.0268,True
+trust4,Swin-B-BGF-V3 kept,94.0,94.3547,0.3547,True
+lesion,lesion_weights on lesion (n=116),28.3,28.3028,0.0028,True
+lesion,lesion_weights lift (median),1.64,1.6435,0.0035,True
+lesion,lesion_weights peak on lesion,91.0,91.3793,0.3793,True
+lesion,leaf_weights on lesion (n=116),15.8,15.7512,-0.0488,True
+lesion,leaf_weights lift (median),0.91,0.9082,-0.0018,True
+lesion,leaf_weights peak on lesion,49.0,49.1379,0.1379,True
+lesion,gradcam_final on lesion (n=116),13.1,13.1295,0.0295,True
+lesion,gradcam_final lift (median),0.47,0.4745,0.0045,True
+lesion,gradcam_final peak on lesion,29.0,29.3103,0.3103,True
+lesion,gradcam_backbone on lesion (n=116),12.6,12.5942,-0.0058,True
+lesion,gradcam_backbone lift (median),0.56,0.5609,0.0009,True
+lesion,gradcam_backbone peak on lesion,32.0,31.8966,-0.1034,True
+lesion,lesion_weights_abmil on lesion (n=116),30.3,30.3088,0.0088,True
+lesion,lesion_weights_abmil lift (median),1.77,1.7691,-0.0009,True
+lesion,lesion_weights_abmil peak on lesion,93.0,93.1034,0.1034,True
+lesion,lesion_weights_campool on lesion (n=116),26.7,26.7145,0.0145,True
+lesion,lesion_weights_campool lift (median),1.54,1.5366,-0.0034,True
+lesion,lesion_weights_campool peak on lesion,88.0,87.931,-0.069,True
+explain,lesion deletion AUC (n=900),0.167,0.1667,-0.0003,True
+explain,lesion insertion AUC (n=900),0.354,0.3543,0.0003,True
+explain,lesion AP (n=123),0.48,0.4805,0.0005,True
+explain,lesion IoU top10 (n=123),0.28,0.2774,-0.0026,True
+explain,lesion precision top10 (n=123),0.43,0.4342,0.0042,True
+explain,lesion recall top10 (n=123),0.53,0.5293,-0.0007,True
+explain,lesion Spearman stability (n=1800),0.966,0.9664,0.0004,True
+explain,leaf deletion AUC (n=900),0.189,0.189,0.0,True
+explain,leaf insertion AUC (n=900),0.377,0.3773,0.0003,True
+explain,leaf AP (n=123),0.21,0.2131,0.0031,True
+explain,leaf IoU top10 (n=123),0.1,0.102,0.002,True
+explain,leaf precision top10 (n=123),0.18,0.1798,-0.0002,True
+explain,leaf recall top10 (n=123),0.21,0.2107,0.0007,True
+explain,leaf Spearman stability (n=1800),0.975,0.9748,-0.0002,True
+explain,gradcam deletion AUC (n=900),0.217,0.2171,0.0001,True
+explain,gradcam insertion AUC (n=900),0.403,0.4033,0.0003,True
+explain,gradcam AP (n=123),0.17,0.1712,0.0012,True
+explain,gradcam IoU top10 (n=123),0.08,0.0842,0.0042,True
+explain,gradcam precision top10 (n=123),0.15,0.1522,0.0022,True
+explain,gradcam recall top10 (n=123),0.16,0.1642,0.0042,True
+explain,gradcam Spearman stability (n=1800),0.705,0.705,-0.0,True
+explain,random deletion AUC (n=900),0.275,0.2748,-0.0002,True
+explain,random insertion AUC (n=900),0.279,0.2788,-0.0002,True
+explain,random AP (n=123),0.11,0.1132,0.0032,True
+explain,random IoU top10 (n=123),0.05,0.0471,-0.0029,True
+explain,random precision top10 (n=123),0.11,0.1056,-0.0044,True
+explain,random recall top10 (n=123),0.09,0.0929,0.0029,True
+explain,lesion_abmil deletion AUC (n=900),0.161,0.161,-0.0,True
+explain,lesion_abmil insertion AUC (n=900),0.353,0.3529,-0.0001,True
+explain,lesion_abmil AP (n=123),0.5,0.4963,-0.0037,True
+explain,lesion_abmil IoU top10 (n=123),0.29,0.2902,0.0002,True
+explain,lesion_abmil precision top10 (n=123),0.45,0.4547,0.0047,True
+explain,lesion_abmil recall top10 (n=123),0.54,0.5424,0.0024,True
+explain,lesion_abmil Spearman stability (n=1800),0.97,0.9702,0.0002,True
+explain,lesion_campool deletion AUC (n=900),0.167,0.1668,-0.0002,True
+explain,lesion_campool insertion AUC (n=900),0.357,0.357,-0.0,True
+explain,lesion_campool AP (n=123),0.42,0.4248,0.0048,True
+explain,lesion_campool IoU top10 (n=123),0.25,0.2528,0.0028,True
+explain,lesion_campool precision top10 (n=123),0.41,0.408,-0.002,True
+explain,lesion_campool recall top10 (n=123),0.49,0.4881,-0.0019,True
+explain,lesion_campool Spearman stability (n=1800),0.96,0.9603,0.0003,True
+phone,fp32 MB,41.8,41.8,0.0,True
+phone,fp32 1 thread ms,177.0,177.2,0.2,True
+phone,fp32 4 threads ms,80.0,79.8,-0.2,True
+phone,fp32 macro-F1 (9 checkpoints),48.3,48.3254,0.0254,True
+phone,w8 MB,11.8,11.8,0.0,True
+phone,w8 1 thread ms,137.0,136.6,-0.4,True
+phone,w8 4 threads ms,66.0,66.0,0.0,True
+phone,w8 macro-F1 (9 checkpoints),48.5,48.5005,0.0005,True
+phone,w8 agreement %,96.0,96.1081,0.1081,True
+phone,fp16 MB,21.3,21.3,0.0,True
+phone,fp16 1 thread ms,283.0,283.4,0.4,True
+phone,fp16 4 threads ms,149.0,148.6,-0.4,True
+phone,int8_static MB,23.6,23.6,0.0,True
+phone,int8_static 1 thread ms,119.0,119.4,0.4,True
+phone,int8_static 4 threads ms,72.0,71.5,-0.5,True
+phone,static 8-bit macro-F1 (PlantDoc held out),35.8,35.8233,0.0233,True
+phone,static 8-bit agreement % (PlantDoc held out),55.0,55.1904,0.1904,True

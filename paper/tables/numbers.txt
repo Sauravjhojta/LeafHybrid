@@ -1,0 +1,31 @@
+additivity: lesion +1.23, crop +1.62, sum +2.85, both +2.60
+LeafHybrid-11M-FD-LESION - LeafHybrid-11M-FD: +1.70 [+1.1,+2.3] 9/9 p=0.00011
+LeafHybrid-11M-B-LESCROP - LeafHybrid-11M-B-CROP: +0.98 [+0.3,+1.7] 9/9 p=0.014
+LeafHybrid-11M-B-LESCROP - LeafHybrid-11M-B-LESION: +1.37 [+0.8,+1.9] 9/9 p=0.0004
+DINOv2-B-LORA - DINOv2-ViT-B14: -1.62 [-3.8,+0.5] 2/9 p=0.12
+DINOv2-B-PROBE - DINOv2-ViT-B14: -7.13 [-8.8,-5.5] 0/9 p=9.4e-06
+TinyViT-5M-BGF-V3 - TinyViT-5M: +9.25 [+4.8,+13.7] 9/9 p=0.0015
+Field-PV final: 72.1 +- 0.9, runs [71.42857142857143, 71.8796992481203, 73.0827067669173], 18-class 70.6 vs Gui 73.4
+PlantWild: 4016 images, kept 3744, classes 16, exact dup 61, near dup 211
+PlantWild TinyViT-11M-BGF-V3 - TinyViT-11M: +10.07 ckpts 9/9 folds 3/3 per fold {'split_lodo_plantcity': 8.52, 'split_lodo_plantdoc': 6.66, 'split_lodo_plantvillage': 15.02}
+PlantWild LeafHybrid-11M-noMS - TinyViT-11M-BGF-V3: -3.20 ckpts 0/9 folds 0/3 per fold {'split_lodo_plantcity': -2.36, 'split_lodo_plantdoc': -4.91, 'split_lodo_plantvillage': -2.34}
+PlantWild LeafHybrid-11M-noLeaf - TinyViT-11M-BGF-V3: -0.07 ckpts 3/9 folds 1/3 per fold {'split_lodo_plantcity': -0.03, 'split_lodo_plantdoc': 0.05, 'split_lodo_plantvillage': -0.23}
+PlantWild LeafHybrid-11M-B-LESION - LeafHybrid-11M: +0.96 ckpts 8/9 folds 3/3 per fold {'split_lodo_plantcity': 0.14, 'split_lodo_plantdoc': 1.26, 'split_lodo_plantvillage': 1.48}
+PlantWild LeafHybrid-11M-B-LESCROP - LeafHybrid-11M-B-LESION: +0.57 ckpts 7/9 folds 3/3 per fold {'split_lodo_plantcity': 0.12, 'split_lodo_plantdoc': 0.71, 'split_lodo_plantvillage': 0.88}
+PlantWild LeafHybrid-11M-B-LESCROP - TinyViT-11M-BGF-V3: -1.71 ckpts 2/9 folds 0/3 per fold {'split_lodo_plantcity': -2.11, 'split_lodo_plantdoc': -2.95, 'split_lodo_plantvillage': -0.07}
+PlantWild LeafHybrid-11M-B-LESCROP - DINOv2-ViT-B14: -2.67 ckpts 1/9 folds 0/3 per fold {'split_lodo_plantcity': -4.4, 'split_lodo_plantdoc': -0.53, 'split_lodo_plantvillage': -3.09}
+PlantWild LeafHybrid-11M-B-LESCROP - DINOv2-B-LORA: -2.65 ckpts 1/9 folds 0/3 per fold {'split_lodo_plantcity': -4.64, 'split_lodo_plantdoc': -0.94, 'split_lodo_plantvillage': -2.36}
+PlantWild LeafHybrid-11M-B-LESCROP - DINOv2-B-PROBE: +4.03 ckpts 9/9 folds 3/3 per fold {'split_lodo_plantcity': 3.46, 'split_lodo_plantdoc': 6.24, 'split_lodo_plantvillage': 2.39}
+PlantWild DeiT-S-BGF-V3 - DeiT-S: +2.56 ckpts 9/9 folds 3/3 per fold {'split_lodo_plantcity': 1.79, 'split_lodo_plantdoc': 5.21, 'split_lodo_plantvillage': 0.68}
+lesion images 116, lesion share of leaf 19.703, lesion>leaf on 116/116 p=9.0e-21
+int8: split_lodo_plantvillage: 53.3->53.1 agree 78; split_lodo_plantcity: 42.5->39.6 agree 51; split_lodo_plantdoc: 47.9->35.5 agree 57; size 41.4->12.7 MB; cpu 35->33 ms
+efficiency: LeafHybrid-11M-B-LESCROP 10.80M 2.09G cpu 30ms gpu1 12.1ms tp 1216; TinyViT-11M-BGF-V3 10.55M 2.02G cpu 24ms gpu1 7.2ms tp 1758; DINOv2-ViT-B14 85.74M 21.94G cpu 118ms gpu1 8.2ms tp 668; Swin-B 86.77M 15.43G cpu 144ms gpu1 20.5ms tp 383
+repro: mean abs split diff 0.76, p=1.00
+stats LeafHybrid-11M-B-LESCROP: params 10.81 ind 84.2 lodo 48.6 xfer 43.8 cross 45.4
+stats TinyViT-11M-BGF-V3: params 10.56 ind 81.9 lodo 44.9 xfer 40.3 cross 41.9
+stats DINOv2-ViT-B14: params 85.74 ind 88.8 lodo 44.0 xfer 41.5 cross 42.3
+stats DINOv2-B-LORA: params 86.03 ind 89.2 lodo 44.0 xfer 39.1 cross 40.7
+stats DINOv2-B-PROBE: params 85.74 ind 86.4 lodo 36.8 xfer 34.4 cross 35.2
+stats TinyViT-11M: params 10.56 ind 74.9 lodo 37.5 xfer 29.5 cross 32.2
+stats DeiT-S: params 21.67 ind 88.3 lodo 36.8 xfer 31.8 cross 33.5
+stats DeiT-S-BGF-V3: params 21.67 ind 86.1 lodo 44.5 xfer 36.5 cross 39.2

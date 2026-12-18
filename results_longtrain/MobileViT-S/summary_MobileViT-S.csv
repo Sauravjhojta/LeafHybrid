@@ -1,0 +1,2 @@
+split_column,train -> test,classes,seeds,accuracy,macro-F1,balanced acc,min / run
+split_indomain_plantdoc,plantdoc -> plantdoc,14/14,1,0.6749 ± 0.0000,0.6381 ± 0.0000,0.6452,22.9

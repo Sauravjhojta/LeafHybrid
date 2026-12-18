@@ -1,0 +1,7 @@
+split,variant,val_agreement,size_MB
+split_lodo_plantvillage,weights_keep_s3fc2,85.0,23.587133407592773
+split_lodo_plantvillage,weights_keep_allfc2,85.6,28.43844509124756
+split_lodo_plantcity,weights_keep_s3fc2,89.60000000000001,23.57852268218994
+split_lodo_plantcity,weights_keep_allfc2,92.60000000000001,28.429835319519043
+split_lodo_plantdoc,weights_keep_s3fc2,94.8,23.590584754943848
+split_lodo_plantdoc,weights_keep_allfc2,94.19999999999999,28.441898345947266

@@ -1,0 +1,9 @@
+The annotations (data/masks*, mask_gt/labels.json, mask_gt/lesion/lesion_labels.json), the split definitions
+(data/manifest_master.csv, data/folds.json, data/fold_exclusions.csv), the result files (results*/) and the trained
+weights in this repository are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Saurav, Ravi Sharma, Faisal Firdous, Pankaj Dhiman, Arvind Kumar.
+
+The photographs these files refer to are NOT part of this repository. They belong to the PlantVillage, PlantDoc,
+PlantCity, PlantWild and Field-PV datasets and remain under the licences of those datasets.

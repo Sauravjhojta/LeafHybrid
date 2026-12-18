@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.lock
+data/images/
+data/images.zip
+data/images_missing.csv
+external_data/
+paper/figures/
+results/smoke/

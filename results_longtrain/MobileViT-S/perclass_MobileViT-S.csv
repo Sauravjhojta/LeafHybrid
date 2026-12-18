@@ -1,0 +1,15 @@
+model,split_column,seed,class,n_test,precision,recall,f1
+MobileViT-S,split_indomain_plantdoc,42,Apple__cedar_apple_rust,13,0.7142857142857143,0.7692307692307693,0.7407407407407407
+MobileViT-S,split_indomain_plantdoc,42,Apple__healthy,14,0.9166666666666666,0.7857142857142857,0.8461538461538461
+MobileViT-S,split_indomain_plantdoc,42,Apple__scab,13,0.7142857142857143,0.7692307692307693,0.7407407407407407
+MobileViT-S,split_indomain_plantdoc,42,Corn__common_rust,17,0.9333333333333333,0.8235294117647058,0.875
+MobileViT-S,split_indomain_plantdoc,42,Corn__gray_leaf_spot,10,0.6,0.6,0.6
+MobileViT-S,split_indomain_plantdoc,42,Corn__northern_leaf_blight,29,0.8064516129032258,0.8620689655172413,0.8333333333333334
+MobileViT-S,split_indomain_plantdoc,42,Tomato__bacterial_spot,15,0.42857142857142855,0.4,0.41379310344827586
+MobileViT-S,split_indomain_plantdoc,42,Tomato__early_blight,12,0.7142857142857143,0.4166666666666667,0.5263157894736842
+MobileViT-S,split_indomain_plantdoc,42,Tomato__healthy,9,0.5,0.7777777777777778,0.6086956521739131
+MobileViT-S,split_indomain_plantdoc,42,Tomato__late_blight,17,0.6470588235294118,0.6470588235294118,0.6470588235294118
+MobileViT-S,split_indomain_plantdoc,42,Tomato__leaf_mold,14,0.5,0.5714285714285714,0.5333333333333333
+MobileViT-S,split_indomain_plantdoc,42,Tomato__mosaic_virus,8,0.3333333333333333,0.125,0.18181818181818182
+MobileViT-S,split_indomain_plantdoc,42,Tomato__septoria_leaf_spot,21,0.6086956521739131,0.6666666666666666,0.6363636363636364
+MobileViT-S,split_indomain_plantdoc,42,Tomato__yellow_leaf_curl_virus,11,0.6923076923076923,0.8181818181818182,0.75

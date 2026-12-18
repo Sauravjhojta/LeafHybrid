@@ -1,0 +1,4 @@
+split_column,train -> test,classes,seeds,accuracy,macro-F1,balanced acc,min / run
+split_lodo_plantdoc,plantvillage + plantcity -> plantdoc,14/14,3,0.4379 ± 0.0113,0.4812 ± 0.0114,0.4478,34.6
+split_lodo_plantcity,plantvillage + plantdoc -> plantcity,11/18,3,0.3882 ± 0.0070,0.3815 ± 0.0099,0.3965,26.9
+split_lodo_plantvillage,plantdoc + plantcity -> plantvillage,16/18,3,0.5023 ± 0.0054,0.5450 ± 0.0065,0.6092,10.1

@@ -1,0 +1,13 @@
+split_column,train -> test,classes,seeds,accuracy,macro-F1,balanced acc,min / run
+split_indomain,plantvillage -> plantvillage,18/18,1,0.9850 ± 0.0000,0.9815 ± 0.0000,0.9821,21.8
+split_indomain_plantcity,plantcity -> plantcity,18/18,1,0.9623 ± 0.0000,0.9514 ± 0.0000,0.9448,6.1
+split_indomain_plantdoc,plantdoc -> plantdoc,14/14,1,0.6404 ± 0.0000,0.5686 ± 0.0000,0.5932,2.6
+split_lodo_plantdoc,plantvillage + plantcity -> plantdoc,14/14,3,0.4152 ± 0.0020,0.4483 ± 0.0027,0.4335,37.3
+split_lodo_plantcity,plantvillage + plantdoc -> plantcity,11/18,3,0.4072 ± 0.0075,0.3936 ± 0.0068,0.3991,30.4
+split_lodo_plantvillage,plantdoc + plantcity -> plantvillage,16/18,3,0.4697 ± 0.0049,0.4955 ± 0.0044,0.5561,9.1
+split_xfer_plantvillage_to_plantcity,plantvillage -> plantcity,11/18,3,0.3191 ± 0.0101,0.3638 ± 0.0091,0.3874,29.1
+split_xfer_plantvillage_to_plantdoc,plantvillage -> plantdoc,14/14,3,0.4861 ± 0.0030,0.4772 ± 0.0008,0.4832,0.1
+split_xfer_plantcity_to_plantvillage,plantcity -> plantvillage,11/18,3,0.3894 ± 0.0061,0.4170 ± 0.0126,0.4577,7.6
+split_xfer_plantcity_to_plantdoc,plantcity -> plantdoc,9/14,3,0.3784 ± 0.0065,0.4309 ± 0.0066,0.3882,0.1
+split_xfer_plantdoc_to_plantvillage,plantdoc -> plantvillage,14/18,3,0.4146 ± 0.0086,0.3959 ± 0.0128,0.4882,3.3
+split_xfer_plantdoc_to_plantcity,plantdoc -> plantcity,9/18,3,0.3365 ± 0.0207,0.3308 ± 0.0195,0.3762,0.1
