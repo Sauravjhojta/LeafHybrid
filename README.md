@@ -29,7 +29,7 @@ from them, byte-exactly, with `prepare_images.py`.
 | `results/<model>/` | One row per training run (split, seed, all scores, software versions), per-class scores and summaries, for all models. Per-image predictions for the final model and the main baselines. |
 | `results/LeafHybrid-11M-B-LESCROP/checkpoints/` | The 21 trained checkpoints of the final model: every split and seed (transfers from the same training dataset share one checkpoint). |
 | `results/external/`, `results/comparison/` | Outputs of the evaluation scripts and of the statistical tests. |
-| `results_repro/`, `results_fieldpv/`, `results_longtrain/` | Re-run of the final model with new seeds; Field-PV; longer training check. |
+| `results_repro/`, `results_fieldpv/`, `results_longtrain/` | Re-run of the final model with new seeds; Field-PV. |
 
 ## Notes on the data
 
